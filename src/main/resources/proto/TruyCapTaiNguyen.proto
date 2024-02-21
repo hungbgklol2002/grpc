@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service TruyCapTaiNguyen {
+    rpc taoTruyCapTaiNguyen(TruyCapTaiNguyenRequest) returns (APIResponse);
+}
+message TruyCapTaiNguyenRequest {
+    string content = 1;
+}
+message QueryRequest {
+    string keyword = 1;
+    string page = 2;
+    string size = 3;
+    string orderFields = 4;
+    string orderTypes = 5;
+}
+
+message APIResponse{
+    string req = 1;
+    string resp = 2;
+    int32 status = 3;
+    string message = 4;
+}
+
+message Empty{
+}
