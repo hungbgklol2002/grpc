@@ -3,29 +3,29 @@ syntax = "proto3";
 option java_package = "com.fds.flex.grpc";
 
 service CongViecXuLy {
-    rpc create(CreateObjectRequest) returns (APIResponse);
+  rpc create(CreateObjectRequest) returns (APIResponse);
 
 }
 message CreateObjectRequest {
-    string primKey = 1;
-    string maHoSo = 2;
-    string maThuTucHanhChinh = 3;
-    string maDichVu = 4;
-    string ngayNopHoSo = 5;
-    string trichYeuHoSo = 6;
-    string chuHoSo_Type = 7;
-    string chuHoSo_MaDinhDanh = 8;
-    string chuHoSo_TenGoi = 9;
-    string kenhThucHienHoSo_Type = 10;
-    string kenhThucHienHoSo_MaMuc = 11;
-    string kenhThucHienHoSo_TenMuc = 12;
+  string primKey = 1;
+  string maHoSo = 2;
+  string maThuTucHanhChinh = 3;
+  string maDichVu = 4;
+  string ngayNopHoSo = 5;
+  string trichYeuHoSo = 6;
+  string chuHoSo_Type = 7;
+  string chuHoSo_MaDinhDanh = 8;
+  string chuHoSo_TenGoi = 9;
+  string kenhThucHienHoSo_Type = 10;
+  string kenhThucHienHoSo_MaMuc = 11;
+  string kenhThucHienHoSo_TenMuc = 12;
 }
 
 message APIResponse{
-    string req = 1;
-    string resp = 2;
-    int32 status = 3;
-    string message = 4;
+  string req = 1;
+  string resp = 2;
+  int32 status = 3;
+  string message = 4;
 }
 
 message Empty{

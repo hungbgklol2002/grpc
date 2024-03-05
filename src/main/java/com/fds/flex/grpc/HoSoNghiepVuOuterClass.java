@@ -19,11 +19,21 @@ public final class HoSoNghiepVuOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string content_JSON = 1;</code>
+     * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+     */
+    java.lang.String getHoSoNghiepVuMaDinhDanh();
+    /**
+     * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getHoSoNghiepVuMaDinhDanhBytes();
+
+    /**
+     * <code>string content_JSON = 2;</code>
      */
     java.lang.String getContentJSON();
     /**
-     * <code>string content_JSON = 1;</code>
+     * <code>string content_JSON = 2;</code>
      */
     com.google.protobuf.ByteString
         getContentJSONBytes();
@@ -41,6 +51,7 @@ public final class HoSoNghiepVuOuterClass {
       super(builder);
     }
     private AddDanhMucGiayToRequest() {
+      hoSoNghiepVuMaDinhDanh_ = "";
       contentJSON_ = "";
     }
 
@@ -69,6 +80,12 @@ public final class HoSoNghiepVuOuterClass {
               done = true;
               break;
             case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              hoSoNghiepVuMaDinhDanh_ = s;
+              break;
+            }
+            case 18: {
               java.lang.String s = input.readStringRequireUtf8();
 
               contentJSON_ = s;
@@ -106,10 +123,44 @@ public final class HoSoNghiepVuOuterClass {
               com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest.Builder.class);
     }
 
-    public static final int CONTENT_JSON_FIELD_NUMBER = 1;
+    public static final int HOSONGHIEPVU_MADINHDANH_FIELD_NUMBER = 1;
+    private volatile java.lang.Object hoSoNghiepVuMaDinhDanh_;
+    /**
+     * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+     */
+    public java.lang.String getHoSoNghiepVuMaDinhDanh() {
+      java.lang.Object ref = hoSoNghiepVuMaDinhDanh_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hoSoNghiepVuMaDinhDanh_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getHoSoNghiepVuMaDinhDanhBytes() {
+      java.lang.Object ref = hoSoNghiepVuMaDinhDanh_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hoSoNghiepVuMaDinhDanh_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CONTENT_JSON_FIELD_NUMBER = 2;
     private volatile java.lang.Object contentJSON_;
     /**
-     * <code>string content_JSON = 1;</code>
+     * <code>string content_JSON = 2;</code>
      */
     public java.lang.String getContentJSON() {
       java.lang.Object ref = contentJSON_;
@@ -124,7 +175,7 @@ public final class HoSoNghiepVuOuterClass {
       }
     }
     /**
-     * <code>string content_JSON = 1;</code>
+     * <code>string content_JSON = 2;</code>
      */
     public com.google.protobuf.ByteString
         getContentJSONBytes() {
@@ -154,8 +205,11 @@ public final class HoSoNghiepVuOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (!getHoSoNghiepVuMaDinhDanhBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, hoSoNghiepVuMaDinhDanh_);
+      }
       if (!getContentJSONBytes().isEmpty()) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, contentJSON_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, contentJSON_);
       }
       unknownFields.writeTo(output);
     }
@@ -166,8 +220,11 @@ public final class HoSoNghiepVuOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (!getHoSoNghiepVuMaDinhDanhBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, hoSoNghiepVuMaDinhDanh_);
+      }
       if (!getContentJSONBytes().isEmpty()) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, contentJSON_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, contentJSON_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -185,6 +242,8 @@ public final class HoSoNghiepVuOuterClass {
       com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest other = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest) obj;
 
       boolean result = true;
+      result = result && getHoSoNghiepVuMaDinhDanh()
+          .equals(other.getHoSoNghiepVuMaDinhDanh());
       result = result && getContentJSON()
           .equals(other.getContentJSON());
       result = result && unknownFields.equals(other.unknownFields);
@@ -198,6 +257,8 @@ public final class HoSoNghiepVuOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + HOSONGHIEPVU_MADINHDANH_FIELD_NUMBER;
+      hash = (53 * hash) + getHoSoNghiepVuMaDinhDanh().hashCode();
       hash = (37 * hash) + CONTENT_JSON_FIELD_NUMBER;
       hash = (53 * hash) + getContentJSON().hashCode();
       hash = (29 * hash) + unknownFields.hashCode();
@@ -333,6 +394,8 @@ public final class HoSoNghiepVuOuterClass {
       @java.lang.Override
       public Builder clear() {
         super.clear();
+        hoSoNghiepVuMaDinhDanh_ = "";
+
         contentJSON_ = "";
 
         return this;
@@ -361,6 +424,7 @@ public final class HoSoNghiepVuOuterClass {
       @java.lang.Override
       public com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest buildPartial() {
         com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest result = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest(this);
+        result.hoSoNghiepVuMaDinhDanh_ = hoSoNghiepVuMaDinhDanh_;
         result.contentJSON_ = contentJSON_;
         onBuilt();
         return result;
@@ -410,6 +474,10 @@ public final class HoSoNghiepVuOuterClass {
 
       public Builder mergeFrom(com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest other) {
         if (other == com.fds.flex.grpc.HoSoNghiepVuOuterClass.AddDanhMucGiayToRequest.getDefaultInstance()) return this;
+        if (!other.getHoSoNghiepVuMaDinhDanh().isEmpty()) {
+          hoSoNghiepVuMaDinhDanh_ = other.hoSoNghiepVuMaDinhDanh_;
+          onChanged();
+        }
         if (!other.getContentJSON().isEmpty()) {
           contentJSON_ = other.contentJSON_;
           onChanged();
@@ -443,9 +511,78 @@ public final class HoSoNghiepVuOuterClass {
         return this;
       }
 
+      private java.lang.Object hoSoNghiepVuMaDinhDanh_ = "";
+      /**
+       * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+       */
+      public java.lang.String getHoSoNghiepVuMaDinhDanh() {
+        java.lang.Object ref = hoSoNghiepVuMaDinhDanh_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hoSoNghiepVuMaDinhDanh_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getHoSoNghiepVuMaDinhDanhBytes() {
+        java.lang.Object ref = hoSoNghiepVuMaDinhDanh_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hoSoNghiepVuMaDinhDanh_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+       */
+      public Builder setHoSoNghiepVuMaDinhDanh(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        hoSoNghiepVuMaDinhDanh_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+       */
+      public Builder clearHoSoNghiepVuMaDinhDanh() {
+        
+        hoSoNghiepVuMaDinhDanh_ = getDefaultInstance().getHoSoNghiepVuMaDinhDanh();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoSoNghiepVu_MaDinhDanh = 1;</code>
+       */
+      public Builder setHoSoNghiepVuMaDinhDanhBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        hoSoNghiepVuMaDinhDanh_ = value;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object contentJSON_ = "";
       /**
-       * <code>string content_JSON = 1;</code>
+       * <code>string content_JSON = 2;</code>
        */
       public java.lang.String getContentJSON() {
         java.lang.Object ref = contentJSON_;
@@ -460,7 +597,7 @@ public final class HoSoNghiepVuOuterClass {
         }
       }
       /**
-       * <code>string content_JSON = 1;</code>
+       * <code>string content_JSON = 2;</code>
        */
       public com.google.protobuf.ByteString
           getContentJSONBytes() {
@@ -476,7 +613,7 @@ public final class HoSoNghiepVuOuterClass {
         }
       }
       /**
-       * <code>string content_JSON = 1;</code>
+       * <code>string content_JSON = 2;</code>
        */
       public Builder setContentJSON(
           java.lang.String value) {
@@ -489,7 +626,7 @@ public final class HoSoNghiepVuOuterClass {
         return this;
       }
       /**
-       * <code>string content_JSON = 1;</code>
+       * <code>string content_JSON = 2;</code>
        */
       public Builder clearContentJSON() {
         
@@ -498,7 +635,7 @@ public final class HoSoNghiepVuOuterClass {
         return this;
       }
       /**
-       * <code>string content_JSON = 1;</code>
+       * <code>string content_JSON = 2;</code>
        */
       public Builder setContentJSONBytes(
           com.google.protobuf.ByteString value) {
@@ -1887,13 +2024,14 @@ public final class HoSoNghiepVuOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022HoSoNghiepVu.proto\"/\n\027AddDanhMucGiayTo" +
-      "Request\022\024\n\014content_JSON\030\001 \001(\t\"I\n\013APIResp" +
-      "onse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006statu" +
-      "s\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2J\n\014HoS" +
-      "oNghiepVu\022:\n\020addDanhMucGiayTo\022\030.AddDanhM" +
-      "ucGiayToRequest\032\014.APIResponseB\023\n\021com.fds" +
-      ".flex.grpcb\006proto3"
+      "\n\022HoSoNghiepVu.proto\"P\n\027AddDanhMucGiayTo" +
+      "Request\022\037\n\027hoSoNghiepVu_MaDinhDanh\030\001 \001(\t" +
+      "\022\024\n\014content_JSON\030\002 \001(\t\"I\n\013APIResponse\022\013\n" +
+      "\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005" +
+      "\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2J\n\014HoSoNghiep" +
+      "Vu\022:\n\020addDanhMucGiayTo\022\030.AddDanhMucGiayT" +
+      "oRequest\032\014.APIResponseB\023\n\021com.fds.flex.g" +
+      "rpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -1912,7 +2050,7 @@ public final class HoSoNghiepVuOuterClass {
     internal_static_AddDanhMucGiayToRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_AddDanhMucGiayToRequest_descriptor,
-        new java.lang.String[] { "ContentJSON", });
+        new java.lang.String[] { "HoSoNghiepVuMaDinhDanh", "ContentJSON", });
     internal_static_APIResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_APIResponse_fieldAccessorTable = new

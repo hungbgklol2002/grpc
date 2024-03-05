@@ -7,7 +7,8 @@ service HoSoNghiepVu {
 
 }
 message AddDanhMucGiayToRequest{
-  string content_JSON = 1;
+  string hoSoNghiepVu_MaDinhDanh = 1;
+  string content_JSON = 2;
 }
 
 message APIResponse{
