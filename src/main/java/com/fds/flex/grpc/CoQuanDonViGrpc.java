@@ -59,6 +59,38 @@ public final class CoQuanDonViGrpc {
      return getFindByMaDinhDanhMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest,
+      com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetPhanLoaiCacCapMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "getPhanLoaiCacCap",
+      requestType = com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest.class,
+      responseType = com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest,
+      com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetPhanLoaiCacCapMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest, com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetPhanLoaiCacCapMethod;
+    if ((getGetPhanLoaiCacCapMethod = CoQuanDonViGrpc.getGetPhanLoaiCacCapMethod) == null) {
+      synchronized (CoQuanDonViGrpc.class) {
+        if ((getGetPhanLoaiCacCapMethod = CoQuanDonViGrpc.getGetPhanLoaiCacCapMethod) == null) {
+          CoQuanDonViGrpc.getGetPhanLoaiCacCapMethod = getGetPhanLoaiCacCapMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest, com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "CoQuanDonVi", "getPhanLoaiCacCap"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new CoQuanDonViMethodDescriptorSupplier("getPhanLoaiCacCap"))
+                  .build();
+          }
+        }
+     }
+     return getGetPhanLoaiCacCapMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.SyncRequest,
       com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getSyncCoQuanDonViMethod;
 
@@ -159,6 +191,13 @@ public final class CoQuanDonViGrpc {
 
     /**
      */
+    public void getPhanLoaiCacCap(com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getGetPhanLoaiCacCapMethod(), responseObserver);
+    }
+
+    /**
+     */
     public void syncCoQuanDonVi(com.fds.flex.grpc.CoQuanDonViOuterClass.SyncRequest request,
         io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
       asyncUnimplementedUnaryCall(getSyncCoQuanDonViMethod(), responseObserver);
@@ -180,6 +219,13 @@ public final class CoQuanDonViGrpc {
                 com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest,
                 com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>(
                   this, METHODID_FIND_BY_MA_DINH_DANH)))
+          .addMethod(
+            getGetPhanLoaiCacCapMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest,
+                com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>(
+                  this, METHODID_GET_PHAN_LOAI_CAC_CAP)))
           .addMethod(
             getSyncCoQuanDonViMethod(),
             asyncUnaryCall(
@@ -226,6 +272,14 @@ public final class CoQuanDonViGrpc {
 
     /**
      */
+    public void getPhanLoaiCacCap(com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getGetPhanLoaiCacCapMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
     public void syncCoQuanDonVi(com.fds.flex.grpc.CoQuanDonViOuterClass.SyncRequest request,
         io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
       asyncUnaryCall(
@@ -264,6 +318,13 @@ public final class CoQuanDonViGrpc {
     public com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse findByMaDinhDanh(com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest request) {
       return blockingUnaryCall(
           getChannel(), getFindByMaDinhDanhMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse getPhanLoaiCacCap(com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getGetPhanLoaiCacCapMethod(), getCallOptions(), request);
     }
 
     /**
@@ -309,6 +370,14 @@ public final class CoQuanDonViGrpc {
 
     /**
      */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getPhanLoaiCacCap(
+        com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getGetPhanLoaiCacCapMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
     public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> syncCoQuanDonVi(
         com.fds.flex.grpc.CoQuanDonViOuterClass.SyncRequest request) {
       return futureUnaryCall(
@@ -325,8 +394,9 @@ public final class CoQuanDonViGrpc {
   }
 
   private static final int METHODID_FIND_BY_MA_DINH_DANH = 0;
-  private static final int METHODID_SYNC_CO_QUAN_DON_VI = 1;
-  private static final int METHODID_GET_ALL = 2;
+  private static final int METHODID_GET_PHAN_LOAI_CAC_CAP = 1;
+  private static final int METHODID_SYNC_CO_QUAN_DON_VI = 2;
+  private static final int METHODID_GET_ALL = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -347,6 +417,10 @@ public final class CoQuanDonViGrpc {
       switch (methodId) {
         case METHODID_FIND_BY_MA_DINH_DANH:
           serviceImpl.findByMaDinhDanh((com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_GET_PHAN_LOAI_CAC_CAP:
+          serviceImpl.getPhanLoaiCacCap((com.fds.flex.grpc.CoQuanDonViOuterClass.FindByMDDRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>) responseObserver);
           break;
         case METHODID_SYNC_CO_QUAN_DON_VI:
@@ -419,6 +493,7 @@ public final class CoQuanDonViGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new CoQuanDonViFileDescriptorSupplier())
               .addMethod(getFindByMaDinhDanhMethod())
+              .addMethod(getGetPhanLoaiCacCapMethod())
               .addMethod(getSyncCoQuanDonViMethod())
               .addMethod(getGetAllMethod())
               .build();

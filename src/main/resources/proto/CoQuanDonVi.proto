@@ -4,6 +4,7 @@ option java_package = "com.fds.flex.grpc";
 
 service CoQuanDonVi {
     rpc findByMaDinhDanh(FindByMDDRequest) returns (APIResponse);
+    rpc getPhanLoaiCacCap(FindByMDDRequest) returns (APIResponse);
     rpc syncCoQuanDonVi(SyncRequest) returns (APIResponse);
     rpc getAll(Empty) returns (APIResponse);
 }
