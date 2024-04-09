@@ -2,10 +2,11 @@ syntax = "proto3";
 
 option java_package = "com.fds.flex.grpc";
 
-service DoanThanhKiemTra {
+service HoatDongThanhTra {
   rpc addThamChieuHSNV(ThamChieuHSNVRequest) returns (APIResponse);
   rpc getGiayToLuuTruSoFromDTKT(MaDinhDanhRequest) returns (APIResponse);
   rpc getHSNV(MaDinhDanhRequest) returns (APIResponse);
+  rpc findByMaDinhDanh(MaDinhDanhRequest) returns (APIResponse);
 }
 
 message MaDinhDanhRequest {

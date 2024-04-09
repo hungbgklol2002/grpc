@@ -4,10 +4,20 @@ option java_package = "com.fds.flex.grpc";
 
 service HoSoNghiepVu {
   rpc addDanhMucGiayTo(AddDanhMucGiayToRequest) returns (APIResponse);
-
+  rpc updateByHoatDongThanhTraThanhVienDoan(ThanhVienDoanRequest) returns (APIResponse);
+  rpc deleteByHoatDongThanhTraThanhVienDoan(ThanhVienDoanDeleteRequest) returns (APIResponse);
 }
 message AddDanhMucGiayToRequest{
-  string content_JSON = 1;
+  string hoSoNghiepVu_MaDinhDanh = 1;
+  string content_JSON = 2;
+}
+message ThanhVienDoanRequest{
+  string hoSoNghiepVu_MaDinhDanh = 1;
+  string thanhVienDoan_JSON = 2;
+}
+message ThanhVienDoanDeleteRequest{
+  string hoSoNghiepVu_MaDinhDanh = 1;
+  string canBo_MaDinhDanh = 2;
 }
 
 message APIResponse{
