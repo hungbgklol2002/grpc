@@ -155,6 +155,38 @@ public final class ThamSoCauHinhGrpc {
      return getGetGiaTriByMaMucMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest,
+      com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> getGetByPrefixMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "getByPrefix",
+      requestType = com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.class,
+      responseType = com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest,
+      com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> getGetByPrefixMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest, com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> getGetByPrefixMethod;
+    if ((getGetByPrefixMethod = ThamSoCauHinhGrpc.getGetByPrefixMethod) == null) {
+      synchronized (ThamSoCauHinhGrpc.class) {
+        if ((getGetByPrefixMethod = ThamSoCauHinhGrpc.getGetByPrefixMethod) == null) {
+          ThamSoCauHinhGrpc.getGetByPrefixMethod = getGetByPrefixMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest, com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "ThamSoCauHinh", "getByPrefix"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new ThamSoCauHinhMethodDescriptorSupplier("getByPrefix"))
+                  .build();
+          }
+        }
+     }
+     return getGetByPrefixMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -210,6 +242,13 @@ public final class ThamSoCauHinhGrpc {
       asyncUnimplementedUnaryCall(getGetGiaTriByMaMucMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void getByPrefix(com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getGetByPrefixMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -240,6 +279,13 @@ public final class ThamSoCauHinhGrpc {
                 com.fds.flex.grpc.ThamSoCauHinhOuterClass.MaMucRequest,
                 com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse>(
                   this, METHODID_GET_GIA_TRI_BY_MA_MUC)))
+          .addMethod(
+            getGetByPrefixMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest,
+                com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse>(
+                  this, METHODID_GET_BY_PREFIX)))
           .build();
     }
   }
@@ -293,6 +339,14 @@ public final class ThamSoCauHinhGrpc {
       asyncUnaryCall(
           getChannel().newCall(getGetGiaTriByMaMucMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void getByPrefix(com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getGetByPrefixMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -339,6 +393,13 @@ public final class ThamSoCauHinhGrpc {
     public com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse getGiaTriByMaMuc(com.fds.flex.grpc.ThamSoCauHinhOuterClass.MaMucRequest request) {
       return blockingUnaryCall(
           getChannel(), getGetGiaTriByMaMucMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse getByPrefix(com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getGetByPrefixMethod(), getCallOptions(), request);
     }
   }
 
@@ -391,12 +452,21 @@ public final class ThamSoCauHinhGrpc {
       return futureUnaryCall(
           getChannel().newCall(getGetGiaTriByMaMucMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse> getByPrefix(
+        com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getGetByPrefixMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_FIND_BY_MA_MUC = 0;
   private static final int METHODID_UPDATE_BY_MA_MUC = 1;
   private static final int METHODID_UPDATE_GIA_TRI_BY_MA_MUC = 2;
   private static final int METHODID_GET_GIA_TRI_BY_MA_MUC = 3;
+  private static final int METHODID_GET_BY_PREFIX = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -429,6 +499,10 @@ public final class ThamSoCauHinhGrpc {
           break;
         case METHODID_GET_GIA_TRI_BY_MA_MUC:
           serviceImpl.getGiaTriByMaMuc((com.fds.flex.grpc.ThamSoCauHinhOuterClass.MaMucRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_GET_BY_PREFIX:
+          serviceImpl.getByPrefix((com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThamSoCauHinhOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -496,6 +570,7 @@ public final class ThamSoCauHinhGrpc {
               .addMethod(getUpdateByMaMucMethod())
               .addMethod(getUpdateGiaTriByMaMucMethod())
               .addMethod(getGetGiaTriByMaMucMethod())
+              .addMethod(getGetByPrefixMethod())
               .build();
         }
       }

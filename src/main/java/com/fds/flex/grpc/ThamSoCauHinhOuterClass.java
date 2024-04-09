@@ -564,6 +564,556 @@ public final class ThamSoCauHinhOuterClass {
 
   }
 
+  public interface PrefixRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:PrefixRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string prefix = 1;</code>
+     */
+    java.lang.String getPrefix();
+    /**
+     * <code>string prefix = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getPrefixBytes();
+  }
+  /**
+   * Protobuf type {@code PrefixRequest}
+   */
+  public  static final class PrefixRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:PrefixRequest)
+      PrefixRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PrefixRequest.newBuilder() to construct.
+    private PrefixRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PrefixRequest() {
+      prefix_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private PrefixRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              prefix_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.ThamSoCauHinhOuterClass.internal_static_PrefixRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.ThamSoCauHinhOuterClass.internal_static_PrefixRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.class, com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.Builder.class);
+    }
+
+    public static final int PREFIX_FIELD_NUMBER = 1;
+    private volatile java.lang.Object prefix_;
+    /**
+     * <code>string prefix = 1;</code>
+     */
+    public java.lang.String getPrefix() {
+      java.lang.Object ref = prefix_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prefix_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string prefix = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getPrefixBytes() {
+      java.lang.Object ref = prefix_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prefix_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getPrefixBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, prefix_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getPrefixBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, prefix_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest other = (com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest) obj;
+
+      boolean result = true;
+      result = result && getPrefix()
+          .equals(other.getPrefix());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PREFIX_FIELD_NUMBER;
+      hash = (53 * hash) + getPrefix().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code PrefixRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:PrefixRequest)
+        com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.ThamSoCauHinhOuterClass.internal_static_PrefixRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.ThamSoCauHinhOuterClass.internal_static_PrefixRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.class, com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        prefix_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.ThamSoCauHinhOuterClass.internal_static_PrefixRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest build() {
+        com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest buildPartial() {
+        com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest result = new com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest(this);
+        result.prefix_ = prefix_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest) {
+          return mergeFrom((com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest other) {
+        if (other == com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest.getDefaultInstance()) return this;
+        if (!other.getPrefix().isEmpty()) {
+          prefix_ = other.prefix_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object prefix_ = "";
+      /**
+       * <code>string prefix = 1;</code>
+       */
+      public java.lang.String getPrefix() {
+        java.lang.Object ref = prefix_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prefix_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string prefix = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getPrefixBytes() {
+        java.lang.Object ref = prefix_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prefix_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string prefix = 1;</code>
+       */
+      public Builder setPrefix(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        prefix_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prefix = 1;</code>
+       */
+      public Builder clearPrefix() {
+        
+        prefix_ = getDefaultInstance().getPrefix();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prefix = 1;</code>
+       */
+      public Builder setPrefixBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        prefix_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:PrefixRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:PrefixRequest)
+    private static final com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest();
+    }
+
+    public static com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PrefixRequest>
+        PARSER = new com.google.protobuf.AbstractParser<PrefixRequest>() {
+      @java.lang.Override
+      public PrefixRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new PrefixRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<PrefixRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PrefixRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.ThamSoCauHinhOuterClass.PrefixRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface UpdateRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:UpdateRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -3243,6 +3793,11 @@ public final class ThamSoCauHinhOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_MaMucRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_PrefixRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_PrefixRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_UpdateRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3272,18 +3827,20 @@ public final class ThamSoCauHinhOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\023ThamSoCauHinh.proto\"\035\n\014MaMucRequest\022\r\n" +
-      "\005MaMuc\030\001 \001(\t\"8\n\rUpdateRequest\022\n\n\002id\030\001 \001(" +
-      "\t\022\033\n\023ThamSoCauHinhReqDTO\030\002 \001(\t\"4\n\023Update" +
-      "GiaTriRequest\022\r\n\005maMuc\030\001 \001(\t\022\016\n\006giaTri\030\002" +
-      " \001(\t\"I\n\013APIResponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp" +
-      "\030\002 \001(\t\022\016\n\006status\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"" +
-      "\007\n\005Empty2\326\001\n\rThamSoCauHinh\022*\n\013findByMaMu" +
-      "c\022\r.MaMucRequest\032\014.APIResponse\022-\n\rupdate" +
-      "ByMaMuc\022\016.UpdateRequest\032\014.APIResponse\0229\n" +
-      "\023updateGiaTriByMaMuc\022\024.UpdateGiaTriReque" +
-      "st\032\014.APIResponse\022/\n\020getGiaTriByMaMuc\022\r.M" +
-      "aMucRequest\032\014.APIResponseB\023\n\021com.fds.fle" +
-      "x.grpcb\006proto3"
+      "\005MaMuc\030\001 \001(\t\"\037\n\rPrefixRequest\022\016\n\006prefix\030" +
+      "\001 \001(\t\"8\n\rUpdateRequest\022\n\n\002id\030\001 \001(\t\022\033\n\023Th" +
+      "amSoCauHinhReqDTO\030\002 \001(\t\"4\n\023UpdateGiaTriR" +
+      "equest\022\r\n\005maMuc\030\001 \001(\t\022\016\n\006giaTri\030\002 \001(\t\"I\n" +
+      "\013APIResponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022" +
+      "\016\n\006status\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empt" +
+      "y2\203\002\n\rThamSoCauHinh\022*\n\013findByMaMuc\022\r.MaM" +
+      "ucRequest\032\014.APIResponse\022-\n\rupdateByMaMuc" +
+      "\022\016.UpdateRequest\032\014.APIResponse\0229\n\023update" +
+      "GiaTriByMaMuc\022\024.UpdateGiaTriRequest\032\014.AP" +
+      "IResponse\022/\n\020getGiaTriByMaMuc\022\r.MaMucReq" +
+      "uest\032\014.APIResponse\022+\n\013getByPrefix\022\016.Pref" +
+      "ixRequest\032\014.APIResponseB\023\n\021com.fds.flex." +
+      "grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -3303,26 +3860,32 @@ public final class ThamSoCauHinhOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_MaMucRequest_descriptor,
         new java.lang.String[] { "MaMuc", });
-    internal_static_UpdateRequest_descriptor =
+    internal_static_PrefixRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_PrefixRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_PrefixRequest_descriptor,
+        new java.lang.String[] { "Prefix", });
+    internal_static_UpdateRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_UpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_UpdateRequest_descriptor,
         new java.lang.String[] { "Id", "ThamSoCauHinhReqDTO", });
     internal_static_UpdateGiaTriRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_UpdateGiaTriRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_UpdateGiaTriRequest_descriptor,
         new java.lang.String[] { "MaMuc", "GiaTri", });
     internal_static_APIResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_APIResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_APIResponse_descriptor,
         new java.lang.String[] { "Req", "Resp", "Status", "Message", });
     internal_static_Empty_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_Empty_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_Empty_descriptor,

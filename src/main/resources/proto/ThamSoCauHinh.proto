@@ -7,9 +7,13 @@ service ThamSoCauHinh {
     rpc updateByMaMuc(UpdateRequest) returns (APIResponse);
     rpc updateGiaTriByMaMuc(UpdateGiaTriRequest) returns (APIResponse);
     rpc getGiaTriByMaMuc(MaMucRequest) returns (APIResponse);
+    rpc getByPrefix(PrefixRequest) returns (APIResponse);
 }
 message MaMucRequest {
     string MaMuc = 1;
+}
+message PrefixRequest {
+    string prefix = 1;
 }
 message UpdateRequest {
     string id = 1;
