@@ -6,6 +6,10 @@ service ThongBaoKetLuan {
   rpc addThamChieuHSNV(ThamChieuHSNVRequest) returns (APIResponse);
   rpc getGiayToLuuTruSoFromKLTKTByDoanTKT(MaDinhDanhRequest) returns (APIResponse);
   rpc filterThongBaoKetLuanByDoiTuongKetLuan(MaDinhDanhRequest) returns (APIResponse);
+  rpc findByMaDinhDanh(MDDRequest) returns (APIResponse);
+}
+message MDDRequest {
+  string maDinhDanh = 1;
 }
 message MaDinhDanhRequest {
   string doanThanhKiemTra_MaDinhDanh = 1;
