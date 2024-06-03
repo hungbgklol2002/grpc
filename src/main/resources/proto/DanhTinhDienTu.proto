@@ -20,12 +20,11 @@ service DanhTinhDienTu {
   rpc randomMaXacThuc(RandomMaXacThucRequest) returns (APIResponse);
   rpc resetPasswordByMaXacThuc(ResetPwdByMXTRequest) returns (APIResponse);
   rpc syncDanhTinhDienTuByCCCD(SyncDanhTinhDienTuByCCDRequest) returns (APIResponse);
-
-
 }
 message FindByIdRequest {
   string id = 1;
 }
+
 message FindByMaSoIdRequest {
   string maSoId = 1;
 }

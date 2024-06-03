@@ -4,6 +4,14 @@ option java_package = "com.fds.flex.grpc";
 
 service TruyCapTaiNguyen {
     rpc taoTruyCapTaiNguyen(TruyCapTaiNguyenRequest) returns (APIResponse);
+    rpc ghiLogDangXuat(NoContentRequest) returns (APIResponse);
+    rpc ghiLogDangNhap(NoContentRequest) returns (APIResponse);
+    rpc ghiLogTruyCap(TruyCapRequest) returns (APIResponse);
+}
+message TruyCapRequest {
+    string tenPage = 1;
+}
+message NoContentRequest {
 }
 message TruyCapTaiNguyenRequest {
     string content = 1;
