@@ -20,6 +20,16 @@ service DanhTinhDienTu {
   rpc randomMaXacThuc(RandomMaXacThucRequest) returns (APIResponse);
   rpc resetPasswordByMaXacThuc(ResetPwdByMXTRequest) returns (APIResponse);
   rpc syncDanhTinhDienTuByCCCD(SyncDanhTinhDienTuByCCDRequest) returns (APIResponse);
+<<<<<<< HEAD
+=======
+  rpc findCanBoByVaiTroSuDung(FindByVaiTroSuDungRequest) returns (APIResponse);
+
+
+>>>>>>> 05c51490896bdfc1e931f93da22653966f5183c5
+}
+
+message FindByVaiTroSuDungRequest {
+  string vaiTroSuDung = 1;
 }
 message FindByIdRequest {
   string id = 1;
