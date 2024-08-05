@@ -4,8 +4,13 @@ option java_package = "com.fds.flex.grpc";
 
 service ViTriChucDanh {
     rpc findVaiTroSuDungByCanBo(MaDinhDanhRequest) returns (APIResponse);
+    rpc findByMaDinhDanh(FindByMDDRequest) returns (APIResponse);
 }
 message MaDinhDanhRequest {
+    string MaDinhDanh = 1;
+}
+
+message FindByMDDRequest {
     string MaDinhDanh = 1;
 }
 

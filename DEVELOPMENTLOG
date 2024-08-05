@@ -6,3 +6,5 @@
     - Bổ sung findCanBoByVaiTroSuDung trong DanhTinhDienTu
 2024-04-14 09:25_NhuNX
     - clean target
+2024-08-05 14:01_NhuNX
+    - Bổ sung ViTriChucDanh.findByMaDinhDanh trong ViTriChucDanh.proto

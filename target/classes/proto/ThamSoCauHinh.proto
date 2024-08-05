@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service ThamSoCauHinh {
+    rpc findByMaMuc(MaMucRequest) returns (APIResponse);
+    rpc updateByMaMuc(UpdateRequest) returns (APIResponse);
+    rpc updateGiaTriByMaMuc(UpdateGiaTriRequest) returns (APIResponse);
+    rpc getGiaTriByMaMuc(MaMucRequest) returns (APIResponse);
+    rpc getByPrefix(PrefixRequest) returns (APIResponse);
+}
+message MaMucRequest {
+    string MaMuc = 1;
+}
+message PrefixRequest {
+    string prefix = 1;
+}
+message UpdateRequest {
+    string id = 1;
+    string ThamSoCauHinhReqDTO = 2;
+}
+message UpdateGiaTriRequest {
+    string maMuc = 1;
+    string giaTri = 2;
+}
+
+message APIResponse{
+    string req = 1;
+    string resp = 2;
+    int32 status = 3;
+    string message = 4;
+}
+
+message Empty{
+}
