@@ -123,6 +123,38 @@ public final class HoSoNghiepVuGrpc {
      return getDeleteByHoatDongThanhTraThanhVienDoanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getFilterHSNVByMaDinhDanhMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "filterHSNVByMaDinhDanh",
+      requestType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest.class,
+      responseType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getFilterHSNVByMaDinhDanhMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getFilterHSNVByMaDinhDanhMethod;
+    if ((getFilterHSNVByMaDinhDanhMethod = HoSoNghiepVuGrpc.getFilterHSNVByMaDinhDanhMethod) == null) {
+      synchronized (HoSoNghiepVuGrpc.class) {
+        if ((getFilterHSNVByMaDinhDanhMethod = HoSoNghiepVuGrpc.getFilterHSNVByMaDinhDanhMethod) == null) {
+          HoSoNghiepVuGrpc.getFilterHSNVByMaDinhDanhMethod = getFilterHSNVByMaDinhDanhMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "HoSoNghiepVu", "filterHSNVByMaDinhDanh"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new HoSoNghiepVuMethodDescriptorSupplier("filterHSNVByMaDinhDanh"))
+                  .build();
+          }
+        }
+     }
+     return getFilterHSNVByMaDinhDanhMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -171,6 +203,13 @@ public final class HoSoNghiepVuGrpc {
       asyncUnimplementedUnaryCall(getDeleteByHoatDongThanhTraThanhVienDoanMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void filterHSNVByMaDinhDanh(com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getFilterHSNVByMaDinhDanhMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -194,6 +233,13 @@ public final class HoSoNghiepVuGrpc {
                 com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThanhVienDoanDeleteRequest,
                 com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
                   this, METHODID_DELETE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN)))
+          .addMethod(
+            getFilterHSNVByMaDinhDanhMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest,
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
+                  this, METHODID_FILTER_HSNVBY_MA_DINH_DANH)))
           .build();
     }
   }
@@ -239,6 +285,14 @@ public final class HoSoNghiepVuGrpc {
       asyncUnaryCall(
           getChannel().newCall(getDeleteByHoatDongThanhTraThanhVienDoanMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void filterHSNVByMaDinhDanh(com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getFilterHSNVByMaDinhDanhMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -278,6 +332,13 @@ public final class HoSoNghiepVuGrpc {
     public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse deleteByHoatDongThanhTraThanhVienDoan(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThanhVienDoanDeleteRequest request) {
       return blockingUnaryCall(
           getChannel(), getDeleteByHoatDongThanhTraThanhVienDoanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse filterHSNVByMaDinhDanh(com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getFilterHSNVByMaDinhDanhMethod(), getCallOptions(), request);
     }
   }
 
@@ -322,11 +383,20 @@ public final class HoSoNghiepVuGrpc {
       return futureUnaryCall(
           getChannel().newCall(getDeleteByHoatDongThanhTraThanhVienDoanMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> filterHSNVByMaDinhDanh(
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getFilterHSNVByMaDinhDanhMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_ADD_DANH_MUC_GIAY_TO = 0;
   private static final int METHODID_UPDATE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN = 1;
   private static final int METHODID_DELETE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN = 2;
+  private static final int METHODID_FILTER_HSNVBY_MA_DINH_DANH = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -355,6 +425,10 @@ public final class HoSoNghiepVuGrpc {
           break;
         case METHODID_DELETE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN:
           serviceImpl.deleteByHoatDongThanhTraThanhVienDoan((com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThanhVienDoanDeleteRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_FILTER_HSNVBY_MA_DINH_DANH:
+          serviceImpl.filterHSNVByMaDinhDanh((com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -421,6 +495,7 @@ public final class HoSoNghiepVuGrpc {
               .addMethod(getAddDanhMucGiayToMethod())
               .addMethod(getUpdateByHoatDongThanhTraThanhVienDoanMethod())
               .addMethod(getDeleteByHoatDongThanhTraThanhVienDoanMethod())
+              .addMethod(getFilterHSNVByMaDinhDanhMethod())
               .build();
         }
       }

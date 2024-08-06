@@ -2995,11 +2995,10 @@ public final class VaiTroSuDungOuterClass {
       " \001(\t\022\014\n\004page\030\002 \001(\t\022\014\n\004size\030\003 \001(\t\022\023\n\013orde" +
       "rFields\030\004 \001(\t\022\022\n\norderTypes\030\005 \001(\t\"I\n\013API" +
       "Response\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006s" +
-      "tatus\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2d\n" +
-      "\014VaiTroSuDung\022)\n\ncheckAdmin\022\r.MaMucReque" +
-      "st\032\014.APIResponse\022)\n\nfilterPage\022\r.QueryRe" +
-      "quest\032\014.APIResponseB\023\n\021com.fds.flex.grpc" +
-      "b\006proto3"
+      "tatus\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2?\n" +
+      "\014VaiTroSuDung\022/\n\020getVaiTroByMaMuc\022\r.MaMu" +
+      "cRequest\032\014.APIResponseB\023\n\021com.fds.flex.g" +
+      "rpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {

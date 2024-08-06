@@ -1752,9 +1752,10 @@ public final class ChucNangHeThongOuterClass {
       "\n\025ChucNangHeThong.proto\"\016\n\014EmptyRequest\"" +
       "I\n\013APIResponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(" +
       "\t\022\016\n\006status\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Em" +
-      "pty2?\n\017ChucNangHeThong\022,\n\rgetPermission\022" +
-      "\r.EmptyRequest\032\014.APIResponseB\023\n\021com.fds." +
-      "flex.grpcb\006proto3"
+      "pty2p\n\017ChucNangHeThong\022,\n\rgetPermission\022" +
+      "\r.EmptyRequest\032\014.APIResponse\022/\n\020getRoles" +
+      "WithPage\022\r.EmptyRequest\032\014.APIResponseB\023\n" +
+      "\021com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {

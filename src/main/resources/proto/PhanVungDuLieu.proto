@@ -8,6 +8,8 @@ service PhanVungDuLieu {
 message SyncObjectRequest {
     string maMuc = 1;
     string tenMuc = 2;
+    string phanVungDuLieuCha_MaMuc = 3;
+    string phanVungDuLieuCha_TenMuc = 4;
 }
 
 message APIResponse{

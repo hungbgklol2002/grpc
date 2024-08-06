@@ -59,6 +59,38 @@ public final class ChucNangHeThongGrpc {
      return getGetPermissionMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest,
+      com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> getGetRolesWithPageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "getRolesWithPage",
+      requestType = com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest.class,
+      responseType = com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest,
+      com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> getGetRolesWithPageMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest, com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> getGetRolesWithPageMethod;
+    if ((getGetRolesWithPageMethod = ChucNangHeThongGrpc.getGetRolesWithPageMethod) == null) {
+      synchronized (ChucNangHeThongGrpc.class) {
+        if ((getGetRolesWithPageMethod = ChucNangHeThongGrpc.getGetRolesWithPageMethod) == null) {
+          ChucNangHeThongGrpc.getGetRolesWithPageMethod = getGetRolesWithPageMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest, com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "ChucNangHeThong", "getRolesWithPage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new ChucNangHeThongMethodDescriptorSupplier("getRolesWithPage"))
+                  .build();
+          }
+        }
+     }
+     return getGetRolesWithPageMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -93,6 +125,13 @@ public final class ChucNangHeThongGrpc {
       asyncUnimplementedUnaryCall(getGetPermissionMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void getRolesWithPage(com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getGetRolesWithPageMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -102,6 +141,13 @@ public final class ChucNangHeThongGrpc {
                 com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest,
                 com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse>(
                   this, METHODID_GET_PERMISSION)))
+          .addMethod(
+            getGetRolesWithPageMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest,
+                com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse>(
+                  this, METHODID_GET_ROLES_WITH_PAGE)))
           .build();
     }
   }
@@ -131,6 +177,14 @@ public final class ChucNangHeThongGrpc {
       asyncUnaryCall(
           getChannel().newCall(getGetPermissionMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void getRolesWithPage(com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getGetRolesWithPageMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -156,6 +210,13 @@ public final class ChucNangHeThongGrpc {
     public com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse getPermission(com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest request) {
       return blockingUnaryCall(
           getChannel(), getGetPermissionMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse getRolesWithPage(com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getGetRolesWithPageMethod(), getCallOptions(), request);
     }
   }
 
@@ -184,9 +245,18 @@ public final class ChucNangHeThongGrpc {
       return futureUnaryCall(
           getChannel().newCall(getGetPermissionMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse> getRolesWithPage(
+        com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getGetRolesWithPageMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_PERMISSION = 0;
+  private static final int METHODID_GET_ROLES_WITH_PAGE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -207,6 +277,10 @@ public final class ChucNangHeThongGrpc {
       switch (methodId) {
         case METHODID_GET_PERMISSION:
           serviceImpl.getPermission((com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_GET_ROLES_WITH_PAGE:
+          serviceImpl.getRolesWithPage((com.fds.flex.grpc.ChucNangHeThongOuterClass.EmptyRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ChucNangHeThongOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -271,6 +345,7 @@ public final class ChucNangHeThongGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ChucNangHeThongFileDescriptorSupplier())
               .addMethod(getGetPermissionMethod())
+              .addMethod(getGetRolesWithPageMethod())
               .build();
         }
       }

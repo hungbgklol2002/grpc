@@ -37,6 +37,26 @@ public final class PhanVungDuLieuOuterClass {
      */
     com.google.protobuf.ByteString
         getTenMucBytes();
+
+    /**
+     * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+     */
+    java.lang.String getPhanVungDuLieuChaMaMuc();
+    /**
+     * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+     */
+    com.google.protobuf.ByteString
+        getPhanVungDuLieuChaMaMucBytes();
+
+    /**
+     * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+     */
+    java.lang.String getPhanVungDuLieuChaTenMuc();
+    /**
+     * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+     */
+    com.google.protobuf.ByteString
+        getPhanVungDuLieuChaTenMucBytes();
   }
   /**
    * Protobuf type {@code SyncObjectRequest}
@@ -53,6 +73,8 @@ public final class PhanVungDuLieuOuterClass {
     private SyncObjectRequest() {
       maMuc_ = "";
       tenMuc_ = "";
+      phanVungDuLieuChaMaMuc_ = "";
+      phanVungDuLieuChaTenMuc_ = "";
     }
 
     @java.lang.Override
@@ -89,6 +111,18 @@ public final class PhanVungDuLieuOuterClass {
               java.lang.String s = input.readStringRequireUtf8();
 
               tenMuc_ = s;
+              break;
+            }
+            case 26: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              phanVungDuLieuChaMaMuc_ = s;
+              break;
+            }
+            case 34: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              phanVungDuLieuChaTenMuc_ = s;
               break;
             }
             default: {
@@ -191,6 +225,74 @@ public final class PhanVungDuLieuOuterClass {
       }
     }
 
+    public static final int PHANVUNGDULIEUCHA_MAMUC_FIELD_NUMBER = 3;
+    private volatile java.lang.Object phanVungDuLieuChaMaMuc_;
+    /**
+     * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+     */
+    public java.lang.String getPhanVungDuLieuChaMaMuc() {
+      java.lang.Object ref = phanVungDuLieuChaMaMuc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phanVungDuLieuChaMaMuc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+     */
+    public com.google.protobuf.ByteString
+        getPhanVungDuLieuChaMaMucBytes() {
+      java.lang.Object ref = phanVungDuLieuChaMaMuc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phanVungDuLieuChaMaMuc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHANVUNGDULIEUCHA_TENMUC_FIELD_NUMBER = 4;
+    private volatile java.lang.Object phanVungDuLieuChaTenMuc_;
+    /**
+     * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+     */
+    public java.lang.String getPhanVungDuLieuChaTenMuc() {
+      java.lang.Object ref = phanVungDuLieuChaTenMuc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phanVungDuLieuChaTenMuc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+     */
+    public com.google.protobuf.ByteString
+        getPhanVungDuLieuChaTenMucBytes() {
+      java.lang.Object ref = phanVungDuLieuChaTenMuc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phanVungDuLieuChaTenMuc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -211,6 +313,12 @@ public final class PhanVungDuLieuOuterClass {
       if (!getTenMucBytes().isEmpty()) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, tenMuc_);
       }
+      if (!getPhanVungDuLieuChaMaMucBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phanVungDuLieuChaMaMuc_);
+      }
+      if (!getPhanVungDuLieuChaTenMucBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, phanVungDuLieuChaTenMuc_);
+      }
       unknownFields.writeTo(output);
     }
 
@@ -225,6 +333,12 @@ public final class PhanVungDuLieuOuterClass {
       }
       if (!getTenMucBytes().isEmpty()) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, tenMuc_);
+      }
+      if (!getPhanVungDuLieuChaMaMucBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phanVungDuLieuChaMaMuc_);
+      }
+      if (!getPhanVungDuLieuChaTenMucBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, phanVungDuLieuChaTenMuc_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -246,6 +360,10 @@ public final class PhanVungDuLieuOuterClass {
           .equals(other.getMaMuc());
       result = result && getTenMuc()
           .equals(other.getTenMuc());
+      result = result && getPhanVungDuLieuChaMaMuc()
+          .equals(other.getPhanVungDuLieuChaMaMuc());
+      result = result && getPhanVungDuLieuChaTenMuc()
+          .equals(other.getPhanVungDuLieuChaTenMuc());
       result = result && unknownFields.equals(other.unknownFields);
       return result;
     }
@@ -261,6 +379,10 @@ public final class PhanVungDuLieuOuterClass {
       hash = (53 * hash) + getMaMuc().hashCode();
       hash = (37 * hash) + TENMUC_FIELD_NUMBER;
       hash = (53 * hash) + getTenMuc().hashCode();
+      hash = (37 * hash) + PHANVUNGDULIEUCHA_MAMUC_FIELD_NUMBER;
+      hash = (53 * hash) + getPhanVungDuLieuChaMaMuc().hashCode();
+      hash = (37 * hash) + PHANVUNGDULIEUCHA_TENMUC_FIELD_NUMBER;
+      hash = (53 * hash) + getPhanVungDuLieuChaTenMuc().hashCode();
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,6 +520,10 @@ public final class PhanVungDuLieuOuterClass {
 
         tenMuc_ = "";
 
+        phanVungDuLieuChaMaMuc_ = "";
+
+        phanVungDuLieuChaTenMuc_ = "";
+
         return this;
       }
 
@@ -426,6 +552,8 @@ public final class PhanVungDuLieuOuterClass {
         com.fds.flex.grpc.PhanVungDuLieuOuterClass.SyncObjectRequest result = new com.fds.flex.grpc.PhanVungDuLieuOuterClass.SyncObjectRequest(this);
         result.maMuc_ = maMuc_;
         result.tenMuc_ = tenMuc_;
+        result.phanVungDuLieuChaMaMuc_ = phanVungDuLieuChaMaMuc_;
+        result.phanVungDuLieuChaTenMuc_ = phanVungDuLieuChaTenMuc_;
         onBuilt();
         return result;
       }
@@ -480,6 +608,14 @@ public final class PhanVungDuLieuOuterClass {
         }
         if (!other.getTenMuc().isEmpty()) {
           tenMuc_ = other.tenMuc_;
+          onChanged();
+        }
+        if (!other.getPhanVungDuLieuChaMaMuc().isEmpty()) {
+          phanVungDuLieuChaMaMuc_ = other.phanVungDuLieuChaMaMuc_;
+          onChanged();
+        }
+        if (!other.getPhanVungDuLieuChaTenMuc().isEmpty()) {
+          phanVungDuLieuChaTenMuc_ = other.phanVungDuLieuChaTenMuc_;
           onChanged();
         }
         this.mergeUnknownFields(other.unknownFields);
@@ -645,6 +781,144 @@ public final class PhanVungDuLieuOuterClass {
   checkByteStringIsUtf8(value);
         
         tenMuc_ = value;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phanVungDuLieuChaMaMuc_ = "";
+      /**
+       * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+       */
+      public java.lang.String getPhanVungDuLieuChaMaMuc() {
+        java.lang.Object ref = phanVungDuLieuChaMaMuc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phanVungDuLieuChaMaMuc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+       */
+      public com.google.protobuf.ByteString
+          getPhanVungDuLieuChaMaMucBytes() {
+        java.lang.Object ref = phanVungDuLieuChaMaMuc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phanVungDuLieuChaMaMuc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+       */
+      public Builder setPhanVungDuLieuChaMaMuc(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        phanVungDuLieuChaMaMuc_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+       */
+      public Builder clearPhanVungDuLieuChaMaMuc() {
+        
+        phanVungDuLieuChaMaMuc_ = getDefaultInstance().getPhanVungDuLieuChaMaMuc();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phanVungDuLieuCha_MaMuc = 3;</code>
+       */
+      public Builder setPhanVungDuLieuChaMaMucBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        phanVungDuLieuChaMaMuc_ = value;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phanVungDuLieuChaTenMuc_ = "";
+      /**
+       * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+       */
+      public java.lang.String getPhanVungDuLieuChaTenMuc() {
+        java.lang.Object ref = phanVungDuLieuChaTenMuc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phanVungDuLieuChaTenMuc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+       */
+      public com.google.protobuf.ByteString
+          getPhanVungDuLieuChaTenMucBytes() {
+        java.lang.Object ref = phanVungDuLieuChaTenMuc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phanVungDuLieuChaTenMuc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+       */
+      public Builder setPhanVungDuLieuChaTenMuc(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        phanVungDuLieuChaTenMuc_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+       */
+      public Builder clearPhanVungDuLieuChaTenMuc() {
+        
+        phanVungDuLieuChaTenMuc_ = getDefaultInstance().getPhanVungDuLieuChaTenMuc();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string phanVungDuLieuCha_TenMuc = 4;</code>
+       */
+      public Builder setPhanVungDuLieuChaTenMucBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        phanVungDuLieuChaTenMuc_ = value;
         onChanged();
         return this;
       }
@@ -1607,12 +1881,14 @@ public final class PhanVungDuLieuOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024PhanVungDuLieu.proto\"2\n\021SyncObjectRequ" +
-      "est\022\r\n\005maMuc\030\001 \001(\t\022\016\n\006tenMuc\030\002 \001(\t\"I\n\013AP" +
-      "IResponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006" +
-      "status\030\003 \001(\005\022\017\n\007message\030\004 \001(\t2:\n\016PhanVun" +
-      "gDuLieu\022(\n\004sync\022\022.SyncObjectRequest\032\014.AP" +
-      "IResponseB\023\n\021com.fds.flex.grpcb\006proto3"
+      "\n\024PhanVungDuLieu.proto\"u\n\021SyncObjectRequ" +
+      "est\022\r\n\005maMuc\030\001 \001(\t\022\016\n\006tenMuc\030\002 \001(\t\022\037\n\027ph" +
+      "anVungDuLieuCha_MaMuc\030\003 \001(\t\022 \n\030phanVungD" +
+      "uLieuCha_TenMuc\030\004 \001(\t\"I\n\013APIResponse\022\013\n\003" +
+      "req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005\022" +
+      "\017\n\007message\030\004 \001(\t2:\n\016PhanVungDuLieu\022(\n\004sy" +
+      "nc\022\022.SyncObjectRequest\032\014.APIResponseB\023\n\021" +
+      "com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -1631,7 +1907,7 @@ public final class PhanVungDuLieuOuterClass {
     internal_static_SyncObjectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_SyncObjectRequest_descriptor,
-        new java.lang.String[] { "MaMuc", "TenMuc", });
+        new java.lang.String[] { "MaMuc", "TenMuc", "PhanVungDuLieuChaMaMuc", "PhanVungDuLieuChaTenMuc", });
     internal_static_APIResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_APIResponse_fieldAccessorTable = new
