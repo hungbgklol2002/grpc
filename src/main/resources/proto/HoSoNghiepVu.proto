@@ -23,9 +23,6 @@ message ThanhVienDoanDeleteRequest{
   string hoSoNghiepVu_MaDinhDanh = 1;
   string canBo_MaDinhDanh = 2;
 }
-message MaDinhDanhRequest{
-  string hoSoNghiepVu_MaDinhDanh = 1;
-}
 
 message APIResponse{
   string req = 1;

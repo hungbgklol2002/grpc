@@ -4,12 +4,18 @@ option java_package = "com.fds.flex.grpc";
 
 service PhanVungDuLieu {
     rpc sync(SyncObjectRequest) returns (APIResponse);
+    rpc getDanhSach(PLCCRequest) returns (APIResponse);
 }
 message SyncObjectRequest {
     string maMuc = 1;
     string tenMuc = 2;
-    string phanVungDuLieuCha_MaMuc = 3;
-    string phanVungDuLieuCha_TenMuc = 4;
+    string phanVungCha_MaMuc = 3;
+    string phanVungCha_TenMuc = 4;
+    string phanLoaiCacCap = 5;
+    string loaiDuLieu = 6;
+}
+message PLCCRequest{
+    string maMuc = 1;
 }
 
 message APIResponse{
