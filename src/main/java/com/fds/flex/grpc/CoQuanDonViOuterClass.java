@@ -2583,13 +2583,14 @@ public final class CoQuanDonViOuterClass {
       "\022\n\nMaDinhDanh\030\001 \001(\t\"/\n\013SyncRequest\022\022\n\nMa" +
       "DinhDanh\030\001 \001(\t\022\014\n\004body\030\002 \001(\t\"I\n\013APIRespo" +
       "nse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status" +
-      "\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\307\001\n\013CoQ" +
+      "\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\375\001\n\013CoQ" +
       "uanDonVi\0223\n\020findByMaDinhDanh\022\021.FindByMDD" +
       "Request\032\014.APIResponse\0224\n\021getPhanLoaiCacC" +
       "ap\022\021.FindByMDDRequest\032\014.APIResponse\022-\n\017s" +
       "yncCoQuanDonVi\022\014.SyncRequest\032\014.APIRespon" +
-      "se\022\036\n\006getAll\022\006.Empty\032\014.APIResponseB\023\n\021co" +
-      "m.fds.flex.grpcb\006proto3"
+      "se\022\036\n\006getAll\022\006.Empty\032\014.APIResponse\0224\n\034ge" +
+      "tCoQuanTheoPhanVungTruyCap\022\006.Empty\032\014.API" +
+      "ResponseB\023\n\021com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {

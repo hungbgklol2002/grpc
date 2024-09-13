@@ -155,6 +155,38 @@ public final class CoQuanDonViGrpc {
      return getGetAllMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.Empty,
+      com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetCoQuanTheoPhanVungTruyCapMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "getCoQuanTheoPhanVungTruyCap",
+      requestType = com.fds.flex.grpc.CoQuanDonViOuterClass.Empty.class,
+      responseType = com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.Empty,
+      com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetCoQuanTheoPhanVungTruyCapMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.CoQuanDonViOuterClass.Empty, com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getGetCoQuanTheoPhanVungTruyCapMethod;
+    if ((getGetCoQuanTheoPhanVungTruyCapMethod = CoQuanDonViGrpc.getGetCoQuanTheoPhanVungTruyCapMethod) == null) {
+      synchronized (CoQuanDonViGrpc.class) {
+        if ((getGetCoQuanTheoPhanVungTruyCapMethod = CoQuanDonViGrpc.getGetCoQuanTheoPhanVungTruyCapMethod) == null) {
+          CoQuanDonViGrpc.getGetCoQuanTheoPhanVungTruyCapMethod = getGetCoQuanTheoPhanVungTruyCapMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.CoQuanDonViOuterClass.Empty, com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "CoQuanDonVi", "getCoQuanTheoPhanVungTruyCap"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CoQuanDonViOuterClass.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new CoQuanDonViMethodDescriptorSupplier("getCoQuanTheoPhanVungTruyCap"))
+                  .build();
+          }
+        }
+     }
+     return getGetCoQuanTheoPhanVungTruyCapMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -210,6 +242,13 @@ public final class CoQuanDonViGrpc {
       asyncUnimplementedUnaryCall(getGetAllMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void getCoQuanTheoPhanVungTruyCap(com.fds.flex.grpc.CoQuanDonViOuterClass.Empty request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getGetCoQuanTheoPhanVungTruyCapMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -240,6 +279,13 @@ public final class CoQuanDonViGrpc {
                 com.fds.flex.grpc.CoQuanDonViOuterClass.Empty,
                 com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>(
                   this, METHODID_GET_ALL)))
+          .addMethod(
+            getGetCoQuanTheoPhanVungTruyCapMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.CoQuanDonViOuterClass.Empty,
+                com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>(
+                  this, METHODID_GET_CO_QUAN_THEO_PHAN_VUNG_TRUY_CAP)))
           .build();
     }
   }
@@ -293,6 +339,14 @@ public final class CoQuanDonViGrpc {
       asyncUnaryCall(
           getChannel().newCall(getGetAllMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void getCoQuanTheoPhanVungTruyCap(com.fds.flex.grpc.CoQuanDonViOuterClass.Empty request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getGetCoQuanTheoPhanVungTruyCapMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -339,6 +393,13 @@ public final class CoQuanDonViGrpc {
     public com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse getAll(com.fds.flex.grpc.CoQuanDonViOuterClass.Empty request) {
       return blockingUnaryCall(
           getChannel(), getGetAllMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse getCoQuanTheoPhanVungTruyCap(com.fds.flex.grpc.CoQuanDonViOuterClass.Empty request) {
+      return blockingUnaryCall(
+          getChannel(), getGetCoQuanTheoPhanVungTruyCapMethod(), getCallOptions(), request);
     }
   }
 
@@ -391,12 +452,21 @@ public final class CoQuanDonViGrpc {
       return futureUnaryCall(
           getChannel().newCall(getGetAllMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse> getCoQuanTheoPhanVungTruyCap(
+        com.fds.flex.grpc.CoQuanDonViOuterClass.Empty request) {
+      return futureUnaryCall(
+          getChannel().newCall(getGetCoQuanTheoPhanVungTruyCapMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_FIND_BY_MA_DINH_DANH = 0;
   private static final int METHODID_GET_PHAN_LOAI_CAC_CAP = 1;
   private static final int METHODID_SYNC_CO_QUAN_DON_VI = 2;
   private static final int METHODID_GET_ALL = 3;
+  private static final int METHODID_GET_CO_QUAN_THEO_PHAN_VUNG_TRUY_CAP = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -429,6 +499,10 @@ public final class CoQuanDonViGrpc {
           break;
         case METHODID_GET_ALL:
           serviceImpl.getAll((com.fds.flex.grpc.CoQuanDonViOuterClass.Empty) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_GET_CO_QUAN_THEO_PHAN_VUNG_TRUY_CAP:
+          serviceImpl.getCoQuanTheoPhanVungTruyCap((com.fds.flex.grpc.CoQuanDonViOuterClass.Empty) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CoQuanDonViOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -496,6 +570,7 @@ public final class CoQuanDonViGrpc {
               .addMethod(getGetPhanLoaiCacCapMethod())
               .addMethod(getSyncCoQuanDonViMethod())
               .addMethod(getGetAllMethod())
+              .addMethod(getGetCoQuanTheoPhanVungTruyCapMethod())
               .build();
         }
       }

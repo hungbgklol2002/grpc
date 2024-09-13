@@ -12,6 +12,9 @@ message AddDanhMucGiayToRequest{
   string hoSoNghiepVu_MaDinhDanh = 1;
   string content_JSON = 2;
 }
+message MaDinhDanhRequest{
+  string hoSoNghiepVu_MaDinhDanh = 1;
+}
 message ThanhVienDoanRequest{
   string hoSoNghiepVu_MaDinhDanh = 1;
   string thanhVienDoan_JSON = 2;
@@ -19,9 +22,6 @@ message ThanhVienDoanRequest{
 message ThanhVienDoanDeleteRequest{
   string hoSoNghiepVu_MaDinhDanh = 1;
   string canBo_MaDinhDanh = 2;
-}
-message MaDinhDanhRequest{
-  string hoSoNghiepVu_MaDinhDanh = 1;
 }
 
 message APIResponse{

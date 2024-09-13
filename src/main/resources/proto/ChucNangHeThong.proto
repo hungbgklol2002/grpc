@@ -4,6 +4,7 @@ option java_package = "com.fds.flex.grpc";
 
 service ChucNangHeThong {
   rpc getPermission(EmptyRequest) returns (APIResponse);
+  rpc getRolesWithPage(EmptyRequest) returns (APIResponse);
 }
 message EmptyRequest {
 }

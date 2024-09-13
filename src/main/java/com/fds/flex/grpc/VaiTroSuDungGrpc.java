@@ -28,70 +28,6 @@ public final class VaiTroSuDungGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest,
-      com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getCheckAdminMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "checkAdmin",
-      requestType = com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest.class,
-      responseType = com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest,
-      com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getCheckAdminMethod() {
-    io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest, com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getCheckAdminMethod;
-    if ((getCheckAdminMethod = VaiTroSuDungGrpc.getCheckAdminMethod) == null) {
-      synchronized (VaiTroSuDungGrpc.class) {
-        if ((getCheckAdminMethod = VaiTroSuDungGrpc.getCheckAdminMethod) == null) {
-          VaiTroSuDungGrpc.getCheckAdminMethod = getCheckAdminMethod = 
-              io.grpc.MethodDescriptor.<com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest, com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(
-                  "VaiTroSuDung", "checkAdmin"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse.getDefaultInstance()))
-                  .setSchemaDescriptor(new VaiTroSuDungMethodDescriptorSupplier("checkAdmin"))
-                  .build();
-          }
-        }
-     }
-     return getCheckAdminMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest,
-      com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getFilterPageMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "filterPage",
-      requestType = com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest.class,
-      responseType = com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest,
-      com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getFilterPageMethod() {
-    io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest, com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getFilterPageMethod;
-    if ((getFilterPageMethod = VaiTroSuDungGrpc.getFilterPageMethod) == null) {
-      synchronized (VaiTroSuDungGrpc.class) {
-        if ((getFilterPageMethod = VaiTroSuDungGrpc.getFilterPageMethod) == null) {
-          VaiTroSuDungGrpc.getFilterPageMethod = getFilterPageMethod = 
-              io.grpc.MethodDescriptor.<com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest, com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(
-                  "VaiTroSuDung", "filterPage"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse.getDefaultInstance()))
-                  .setSchemaDescriptor(new VaiTroSuDungMethodDescriptorSupplier("filterPage"))
-                  .build();
-          }
-        }
-     }
-     return getFilterPageMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest,
       com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getGetVaiTroByMaMucMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
@@ -152,20 +88,6 @@ public final class VaiTroSuDungGrpc {
 
     /**
      */
-    public void checkAdmin(com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request,
-        io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
-      asyncUnimplementedUnaryCall(getCheckAdminMethod(), responseObserver);
-    }
-
-    /**
-     */
-    public void filterPage(com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest request,
-        io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
-      asyncUnimplementedUnaryCall(getFilterPageMethod(), responseObserver);
-    }
-
-    /**
-     */
     public void getVaiTroByMaMuc(com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request,
         io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
       asyncUnimplementedUnaryCall(getGetVaiTroByMaMucMethod(), responseObserver);
@@ -173,20 +95,6 @@ public final class VaiTroSuDungGrpc {
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
-          .addMethod(
-            getCheckAdminMethod(),
-            asyncUnaryCall(
-              new MethodHandlers<
-                com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest,
-                com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>(
-                  this, METHODID_CHECK_ADMIN)))
-          .addMethod(
-            getFilterPageMethod(),
-            asyncUnaryCall(
-              new MethodHandlers<
-                com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest,
-                com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>(
-                  this, METHODID_FILTER_PAGE)))
           .addMethod(
             getGetVaiTroByMaMucMethod(),
             asyncUnaryCall(
@@ -218,22 +126,6 @@ public final class VaiTroSuDungGrpc {
 
     /**
      */
-    public void checkAdmin(com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request,
-        io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
-      asyncUnaryCall(
-          getChannel().newCall(getCheckAdminMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     */
-    public void filterPage(com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest request,
-        io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
-      asyncUnaryCall(
-          getChannel().newCall(getFilterPageMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     */
     public void getVaiTroByMaMuc(com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request,
         io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> responseObserver) {
       asyncUnaryCall(
@@ -257,20 +149,6 @@ public final class VaiTroSuDungGrpc {
     protected VaiTroSuDungBlockingStub build(io.grpc.Channel channel,
         io.grpc.CallOptions callOptions) {
       return new VaiTroSuDungBlockingStub(channel, callOptions);
-    }
-
-    /**
-     */
-    public com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse checkAdmin(com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request) {
-      return blockingUnaryCall(
-          getChannel(), getCheckAdminMethod(), getCallOptions(), request);
-    }
-
-    /**
-     */
-    public com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse filterPage(com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest request) {
-      return blockingUnaryCall(
-          getChannel(), getFilterPageMethod(), getCallOptions(), request);
     }
 
     /**
@@ -301,22 +179,6 @@ public final class VaiTroSuDungGrpc {
 
     /**
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> checkAdmin(
-        com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request) {
-      return futureUnaryCall(
-          getChannel().newCall(getCheckAdminMethod(), getCallOptions()), request);
-    }
-
-    /**
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> filterPage(
-        com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest request) {
-      return futureUnaryCall(
-          getChannel().newCall(getFilterPageMethod(), getCallOptions()), request);
-    }
-
-    /**
-     */
     public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse> getVaiTroByMaMuc(
         com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest request) {
       return futureUnaryCall(
@@ -324,9 +186,7 @@ public final class VaiTroSuDungGrpc {
     }
   }
 
-  private static final int METHODID_CHECK_ADMIN = 0;
-  private static final int METHODID_FILTER_PAGE = 1;
-  private static final int METHODID_GET_VAI_TRO_BY_MA_MUC = 2;
+  private static final int METHODID_GET_VAI_TRO_BY_MA_MUC = 0;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -345,14 +205,6 @@ public final class VaiTroSuDungGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_CHECK_ADMIN:
-          serviceImpl.checkAdmin((com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest) request,
-              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>) responseObserver);
-          break;
-        case METHODID_FILTER_PAGE:
-          serviceImpl.filterPage((com.fds.flex.grpc.VaiTroSuDungOuterClass.QueryRequest) request,
-              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>) responseObserver);
-          break;
         case METHODID_GET_VAI_TRO_BY_MA_MUC:
           serviceImpl.getVaiTroByMaMuc((com.fds.flex.grpc.VaiTroSuDungOuterClass.MaMucRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.VaiTroSuDungOuterClass.APIResponse>) responseObserver);
@@ -418,8 +270,6 @@ public final class VaiTroSuDungGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new VaiTroSuDungFileDescriptorSupplier())
-              .addMethod(getCheckAdminMethod())
-              .addMethod(getFilterPageMethod())
               .addMethod(getGetVaiTroByMaMucMethod())
               .build();
         }

@@ -3,8 +3,6 @@ syntax = "proto3";
 option java_package = "com.fds.flex.grpc";
 
 service VaiTroSuDung {
-    rpc checkAdmin(MaMucRequest) returns (APIResponse);
-    rpc filterPage(QueryRequest) returns (APIResponse);
     rpc getVaiTroByMaMuc(MaMucRequest) returns (APIResponse);
 }
 message MaMucRequest {

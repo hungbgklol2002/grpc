@@ -21,8 +21,6 @@ service DanhTinhDienTu {
   rpc resetPasswordByMaXacThuc(ResetPwdByMXTRequest) returns (APIResponse);
   rpc syncDanhTinhDienTuByCCCD(SyncDanhTinhDienTuByCCDRequest) returns (APIResponse);
   rpc findCanBoByVaiTroSuDung(FindByVaiTroSuDungRequest) returns (APIResponse);
-
-
 }
 
 message FindByVaiTroSuDungRequest {
@@ -31,6 +29,7 @@ message FindByVaiTroSuDungRequest {
 message FindByIdRequest {
   string id = 1;
 }
+
 message FindByMaSoIdRequest {
   string maSoId = 1;
 }
