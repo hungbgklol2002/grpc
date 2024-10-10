@@ -14,6 +14,2206 @@ public final class HoSoNghiepVuOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface HoatDongThanhTraRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:HoatDongThanhTraRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string hoatDongThanhTra_JSON = 1;</code>
+     */
+    java.lang.String getHoatDongThanhTraJSON();
+    /**
+     * <code>string hoatDongThanhTra_JSON = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getHoatDongThanhTraJSONBytes();
+  }
+  /**
+   * Protobuf type {@code HoatDongThanhTraRequest}
+   */
+  public  static final class HoatDongThanhTraRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:HoatDongThanhTraRequest)
+      HoatDongThanhTraRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use HoatDongThanhTraRequest.newBuilder() to construct.
+    private HoatDongThanhTraRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private HoatDongThanhTraRequest() {
+      hoatDongThanhTraJSON_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private HoatDongThanhTraRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              hoatDongThanhTraJSON_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_HoatDongThanhTraRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_HoatDongThanhTraRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.Builder.class);
+    }
+
+    public static final int HOATDONGTHANHTRA_JSON_FIELD_NUMBER = 1;
+    private volatile java.lang.Object hoatDongThanhTraJSON_;
+    /**
+     * <code>string hoatDongThanhTra_JSON = 1;</code>
+     */
+    public java.lang.String getHoatDongThanhTraJSON() {
+      java.lang.Object ref = hoatDongThanhTraJSON_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hoatDongThanhTraJSON_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string hoatDongThanhTra_JSON = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getHoatDongThanhTraJSONBytes() {
+      java.lang.Object ref = hoatDongThanhTraJSON_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hoatDongThanhTraJSON_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getHoatDongThanhTraJSONBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, hoatDongThanhTraJSON_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getHoatDongThanhTraJSONBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, hoatDongThanhTraJSON_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest other = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest) obj;
+
+      boolean result = true;
+      result = result && getHoatDongThanhTraJSON()
+          .equals(other.getHoatDongThanhTraJSON());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + HOATDONGTHANHTRA_JSON_FIELD_NUMBER;
+      hash = (53 * hash) + getHoatDongThanhTraJSON().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code HoatDongThanhTraRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:HoatDongThanhTraRequest)
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_HoatDongThanhTraRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_HoatDongThanhTraRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        hoatDongThanhTraJSON_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_HoatDongThanhTraRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest build() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest buildPartial() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest result = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest(this);
+        result.hoatDongThanhTraJSON_ = hoatDongThanhTraJSON_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest) {
+          return mergeFrom((com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest other) {
+        if (other == com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.getDefaultInstance()) return this;
+        if (!other.getHoatDongThanhTraJSON().isEmpty()) {
+          hoatDongThanhTraJSON_ = other.hoatDongThanhTraJSON_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object hoatDongThanhTraJSON_ = "";
+      /**
+       * <code>string hoatDongThanhTra_JSON = 1;</code>
+       */
+      public java.lang.String getHoatDongThanhTraJSON() {
+        java.lang.Object ref = hoatDongThanhTraJSON_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hoatDongThanhTraJSON_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string hoatDongThanhTra_JSON = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getHoatDongThanhTraJSONBytes() {
+        java.lang.Object ref = hoatDongThanhTraJSON_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hoatDongThanhTraJSON_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string hoatDongThanhTra_JSON = 1;</code>
+       */
+      public Builder setHoatDongThanhTraJSON(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        hoatDongThanhTraJSON_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoatDongThanhTra_JSON = 1;</code>
+       */
+      public Builder clearHoatDongThanhTraJSON() {
+        
+        hoatDongThanhTraJSON_ = getDefaultInstance().getHoatDongThanhTraJSON();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoatDongThanhTra_JSON = 1;</code>
+       */
+      public Builder setHoatDongThanhTraJSONBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        hoatDongThanhTraJSON_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:HoatDongThanhTraRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:HoatDongThanhTraRequest)
+    private static final com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest();
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<HoatDongThanhTraRequest>
+        PARSER = new com.google.protobuf.AbstractParser<HoatDongThanhTraRequest>() {
+      @java.lang.Override
+      public HoatDongThanhTraRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new HoatDongThanhTraRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<HoatDongThanhTraRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<HoatDongThanhTraRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface VuViecDonThuRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:VuViecDonThuRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string vuViecDonThu_JSON = 1;</code>
+     */
+    java.lang.String getVuViecDonThuJSON();
+    /**
+     * <code>string vuViecDonThu_JSON = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getVuViecDonThuJSONBytes();
+  }
+  /**
+   * Protobuf type {@code VuViecDonThuRequest}
+   */
+  public  static final class VuViecDonThuRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:VuViecDonThuRequest)
+      VuViecDonThuRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use VuViecDonThuRequest.newBuilder() to construct.
+    private VuViecDonThuRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private VuViecDonThuRequest() {
+      vuViecDonThuJSON_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private VuViecDonThuRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              vuViecDonThuJSON_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_VuViecDonThuRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_VuViecDonThuRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.Builder.class);
+    }
+
+    public static final int VUVIECDONTHU_JSON_FIELD_NUMBER = 1;
+    private volatile java.lang.Object vuViecDonThuJSON_;
+    /**
+     * <code>string vuViecDonThu_JSON = 1;</code>
+     */
+    public java.lang.String getVuViecDonThuJSON() {
+      java.lang.Object ref = vuViecDonThuJSON_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        vuViecDonThuJSON_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string vuViecDonThu_JSON = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getVuViecDonThuJSONBytes() {
+      java.lang.Object ref = vuViecDonThuJSON_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        vuViecDonThuJSON_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getVuViecDonThuJSONBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, vuViecDonThuJSON_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getVuViecDonThuJSONBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, vuViecDonThuJSON_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest other = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest) obj;
+
+      boolean result = true;
+      result = result && getVuViecDonThuJSON()
+          .equals(other.getVuViecDonThuJSON());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + VUVIECDONTHU_JSON_FIELD_NUMBER;
+      hash = (53 * hash) + getVuViecDonThuJSON().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code VuViecDonThuRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:VuViecDonThuRequest)
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_VuViecDonThuRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_VuViecDonThuRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        vuViecDonThuJSON_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_VuViecDonThuRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest build() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest buildPartial() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest result = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest(this);
+        result.vuViecDonThuJSON_ = vuViecDonThuJSON_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest) {
+          return mergeFrom((com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest other) {
+        if (other == com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.getDefaultInstance()) return this;
+        if (!other.getVuViecDonThuJSON().isEmpty()) {
+          vuViecDonThuJSON_ = other.vuViecDonThuJSON_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object vuViecDonThuJSON_ = "";
+      /**
+       * <code>string vuViecDonThu_JSON = 1;</code>
+       */
+      public java.lang.String getVuViecDonThuJSON() {
+        java.lang.Object ref = vuViecDonThuJSON_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          vuViecDonThuJSON_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string vuViecDonThu_JSON = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getVuViecDonThuJSONBytes() {
+        java.lang.Object ref = vuViecDonThuJSON_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          vuViecDonThuJSON_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string vuViecDonThu_JSON = 1;</code>
+       */
+      public Builder setVuViecDonThuJSON(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        vuViecDonThuJSON_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string vuViecDonThu_JSON = 1;</code>
+       */
+      public Builder clearVuViecDonThuJSON() {
+        
+        vuViecDonThuJSON_ = getDefaultInstance().getVuViecDonThuJSON();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string vuViecDonThu_JSON = 1;</code>
+       */
+      public Builder setVuViecDonThuJSONBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        vuViecDonThuJSON_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:VuViecDonThuRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:VuViecDonThuRequest)
+    private static final com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest();
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<VuViecDonThuRequest>
+        PARSER = new com.google.protobuf.AbstractParser<VuViecDonThuRequest>() {
+      @java.lang.Override
+      public VuViecDonThuRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new VuViecDonThuRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<VuViecDonThuRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<VuViecDonThuRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface XuLyDonThuRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:XuLyDonThuRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string xuLyDonThu_JSON = 1;</code>
+     */
+    java.lang.String getXuLyDonThuJSON();
+    /**
+     * <code>string xuLyDonThu_JSON = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getXuLyDonThuJSONBytes();
+  }
+  /**
+   * Protobuf type {@code XuLyDonThuRequest}
+   */
+  public  static final class XuLyDonThuRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:XuLyDonThuRequest)
+      XuLyDonThuRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use XuLyDonThuRequest.newBuilder() to construct.
+    private XuLyDonThuRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private XuLyDonThuRequest() {
+      xuLyDonThuJSON_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private XuLyDonThuRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              xuLyDonThuJSON_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_XuLyDonThuRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_XuLyDonThuRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.Builder.class);
+    }
+
+    public static final int XULYDONTHU_JSON_FIELD_NUMBER = 1;
+    private volatile java.lang.Object xuLyDonThuJSON_;
+    /**
+     * <code>string xuLyDonThu_JSON = 1;</code>
+     */
+    public java.lang.String getXuLyDonThuJSON() {
+      java.lang.Object ref = xuLyDonThuJSON_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        xuLyDonThuJSON_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string xuLyDonThu_JSON = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getXuLyDonThuJSONBytes() {
+      java.lang.Object ref = xuLyDonThuJSON_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        xuLyDonThuJSON_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getXuLyDonThuJSONBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, xuLyDonThuJSON_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getXuLyDonThuJSONBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, xuLyDonThuJSON_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest other = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest) obj;
+
+      boolean result = true;
+      result = result && getXuLyDonThuJSON()
+          .equals(other.getXuLyDonThuJSON());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + XULYDONTHU_JSON_FIELD_NUMBER;
+      hash = (53 * hash) + getXuLyDonThuJSON().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code XuLyDonThuRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:XuLyDonThuRequest)
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_XuLyDonThuRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_XuLyDonThuRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        xuLyDonThuJSON_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_XuLyDonThuRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest build() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest buildPartial() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest result = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest(this);
+        result.xuLyDonThuJSON_ = xuLyDonThuJSON_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest) {
+          return mergeFrom((com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest other) {
+        if (other == com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.getDefaultInstance()) return this;
+        if (!other.getXuLyDonThuJSON().isEmpty()) {
+          xuLyDonThuJSON_ = other.xuLyDonThuJSON_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object xuLyDonThuJSON_ = "";
+      /**
+       * <code>string xuLyDonThu_JSON = 1;</code>
+       */
+      public java.lang.String getXuLyDonThuJSON() {
+        java.lang.Object ref = xuLyDonThuJSON_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          xuLyDonThuJSON_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string xuLyDonThu_JSON = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getXuLyDonThuJSONBytes() {
+        java.lang.Object ref = xuLyDonThuJSON_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          xuLyDonThuJSON_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string xuLyDonThu_JSON = 1;</code>
+       */
+      public Builder setXuLyDonThuJSON(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        xuLyDonThuJSON_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string xuLyDonThu_JSON = 1;</code>
+       */
+      public Builder clearXuLyDonThuJSON() {
+        
+        xuLyDonThuJSON_ = getDefaultInstance().getXuLyDonThuJSON();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string xuLyDonThu_JSON = 1;</code>
+       */
+      public Builder setXuLyDonThuJSONBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        xuLyDonThuJSON_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:XuLyDonThuRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:XuLyDonThuRequest)
+    private static final com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest();
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<XuLyDonThuRequest>
+        PARSER = new com.google.protobuf.AbstractParser<XuLyDonThuRequest>() {
+      @java.lang.Override
+      public XuLyDonThuRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new XuLyDonThuRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<XuLyDonThuRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<XuLyDonThuRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ThongBaoKetLuanRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ThongBaoKetLuanRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string thongBaoKetLuan_JSON = 1;</code>
+     */
+    java.lang.String getThongBaoKetLuanJSON();
+    /**
+     * <code>string thongBaoKetLuan_JSON = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getThongBaoKetLuanJSONBytes();
+  }
+  /**
+   * Protobuf type {@code ThongBaoKetLuanRequest}
+   */
+  public  static final class ThongBaoKetLuanRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:ThongBaoKetLuanRequest)
+      ThongBaoKetLuanRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ThongBaoKetLuanRequest.newBuilder() to construct.
+    private ThongBaoKetLuanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ThongBaoKetLuanRequest() {
+      thongBaoKetLuanJSON_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private ThongBaoKetLuanRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              thongBaoKetLuanJSON_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_ThongBaoKetLuanRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_ThongBaoKetLuanRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.Builder.class);
+    }
+
+    public static final int THONGBAOKETLUAN_JSON_FIELD_NUMBER = 1;
+    private volatile java.lang.Object thongBaoKetLuanJSON_;
+    /**
+     * <code>string thongBaoKetLuan_JSON = 1;</code>
+     */
+    public java.lang.String getThongBaoKetLuanJSON() {
+      java.lang.Object ref = thongBaoKetLuanJSON_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        thongBaoKetLuanJSON_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string thongBaoKetLuan_JSON = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getThongBaoKetLuanJSONBytes() {
+      java.lang.Object ref = thongBaoKetLuanJSON_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        thongBaoKetLuanJSON_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getThongBaoKetLuanJSONBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, thongBaoKetLuanJSON_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getThongBaoKetLuanJSONBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, thongBaoKetLuanJSON_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest other = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest) obj;
+
+      boolean result = true;
+      result = result && getThongBaoKetLuanJSON()
+          .equals(other.getThongBaoKetLuanJSON());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + THONGBAOKETLUAN_JSON_FIELD_NUMBER;
+      hash = (53 * hash) + getThongBaoKetLuanJSON().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code ThongBaoKetLuanRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ThongBaoKetLuanRequest)
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_ThongBaoKetLuanRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_ThongBaoKetLuanRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.class, com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        thongBaoKetLuanJSON_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.internal_static_ThongBaoKetLuanRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest build() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest buildPartial() {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest result = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest(this);
+        result.thongBaoKetLuanJSON_ = thongBaoKetLuanJSON_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest) {
+          return mergeFrom((com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest other) {
+        if (other == com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.getDefaultInstance()) return this;
+        if (!other.getThongBaoKetLuanJSON().isEmpty()) {
+          thongBaoKetLuanJSON_ = other.thongBaoKetLuanJSON_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object thongBaoKetLuanJSON_ = "";
+      /**
+       * <code>string thongBaoKetLuan_JSON = 1;</code>
+       */
+      public java.lang.String getThongBaoKetLuanJSON() {
+        java.lang.Object ref = thongBaoKetLuanJSON_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          thongBaoKetLuanJSON_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string thongBaoKetLuan_JSON = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getThongBaoKetLuanJSONBytes() {
+        java.lang.Object ref = thongBaoKetLuanJSON_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          thongBaoKetLuanJSON_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string thongBaoKetLuan_JSON = 1;</code>
+       */
+      public Builder setThongBaoKetLuanJSON(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        thongBaoKetLuanJSON_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string thongBaoKetLuan_JSON = 1;</code>
+       */
+      public Builder clearThongBaoKetLuanJSON() {
+        
+        thongBaoKetLuanJSON_ = getDefaultInstance().getThongBaoKetLuanJSON();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string thongBaoKetLuan_JSON = 1;</code>
+       */
+      public Builder setThongBaoKetLuanJSONBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        thongBaoKetLuanJSON_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:ThongBaoKetLuanRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:ThongBaoKetLuanRequest)
+    private static final com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest();
+    }
+
+    public static com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ThongBaoKetLuanRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ThongBaoKetLuanRequest>() {
+      @java.lang.Override
+      public ThongBaoKetLuanRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new ThongBaoKetLuanRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<ThongBaoKetLuanRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ThongBaoKetLuanRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface AddDanhMucGiayToRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:AddDanhMucGiayToRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -3925,6 +6125,26 @@ public final class HoSoNghiepVuOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_HoatDongThanhTraRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_HoatDongThanhTraRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_VuViecDonThuRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_VuViecDonThuRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_XuLyDonThuRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_XuLyDonThuRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ThongBaoKetLuanRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_ThongBaoKetLuanRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_AddDanhMucGiayToRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3963,25 +6183,37 @@ public final class HoSoNghiepVuOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022HoSoNghiepVu.proto\"P\n\027AddDanhMucGiayTo" +
-      "Request\022\037\n\027hoSoNghiepVu_MaDinhDanh\030\001 \001(\t" +
-      "\022\024\n\014content_JSON\030\002 \001(\t\"4\n\021MaDinhDanhRequ" +
-      "est\022\037\n\027hoSoNghiepVu_MaDinhDanh\030\001 \001(\t\"S\n\024" +
-      "ThanhVienDoanRequest\022\037\n\027hoSoNghiepVu_MaD" +
-      "inhDanh\030\001 \001(\t\022\032\n\022thanhVienDoan_JSON\030\002 \001(" +
-      "\t\"W\n\032ThanhVienDoanDeleteRequest\022\037\n\027hoSoN" +
-      "ghiepVu_MaDinhDanh\030\001 \001(\t\022\030\n\020canBo_MaDinh" +
-      "Danh\030\002 \001(\t\"I\n\013APIResponse\022\013\n\003req\030\001 \001(\t\022\014" +
-      "\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005\022\017\n\007message\030" +
-      "\004 \001(\t\"\007\n\005Empty2\250\002\n\014HoSoNghiepVu\022:\n\020addDa" +
-      "nhMucGiayTo\022\030.AddDanhMucGiayToRequest\032\014." +
-      "APIResponse\022L\n%updateByHoatDongThanhTraT" +
-      "hanhVienDoan\022\025.ThanhVienDoanRequest\032\014.AP" +
-      "IResponse\022R\n%deleteByHoatDongThanhTraTha" +
-      "nhVienDoan\022\033.ThanhVienDoanDeleteRequest\032" +
-      "\014.APIResponse\022:\n\026filterHSNVByMaDinhDanh\022" +
-      "\022.MaDinhDanhRequest\032\014.APIResponseB\023\n\021com" +
-      ".fds.flex.grpcb\006proto3"
+      "\n\022HoSoNghiepVu.proto\"8\n\027HoatDongThanhTra" +
+      "Request\022\035\n\025hoatDongThanhTra_JSON\030\001 \001(\t\"0" +
+      "\n\023VuViecDonThuRequest\022\031\n\021vuViecDonThu_JS" +
+      "ON\030\001 \001(\t\",\n\021XuLyDonThuRequest\022\027\n\017xuLyDon" +
+      "Thu_JSON\030\001 \001(\t\"6\n\026ThongBaoKetLuanRequest" +
+      "\022\034\n\024thongBaoKetLuan_JSON\030\001 \001(\t\"P\n\027AddDan" +
+      "hMucGiayToRequest\022\037\n\027hoSoNghiepVu_MaDinh" +
+      "Danh\030\001 \001(\t\022\024\n\014content_JSON\030\002 \001(\t\"4\n\021MaDi" +
+      "nhDanhRequest\022\037\n\027hoSoNghiepVu_MaDinhDanh" +
+      "\030\001 \001(\t\"S\n\024ThanhVienDoanRequest\022\037\n\027hoSoNg" +
+      "hiepVu_MaDinhDanh\030\001 \001(\t\022\032\n\022thanhVienDoan" +
+      "_JSON\030\002 \001(\t\"W\n\032ThanhVienDoanDeleteReques" +
+      "t\022\037\n\027hoSoNghiepVu_MaDinhDanh\030\001 \001(\t\022\030\n\020ca" +
+      "nBo_MaDinhDanh\030\002 \001(\t\"I\n\013APIResponse\022\013\n\003r" +
+      "eq\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005\022\017" +
+      "\n\007message\030\004 \001(\t\"\007\n\005Empty2\242\004\n\014HoSoNghiepV" +
+      "u\022:\n\020addDanhMucGiayTo\022\030.AddDanhMucGiayTo" +
+      "Request\032\014.APIResponse\022L\n%updateByHoatDon" +
+      "gThanhTraThanhVienDoan\022\025.ThanhVienDoanRe" +
+      "quest\032\014.APIResponse\022R\n%deleteByHoatDongT" +
+      "hanhTraThanhVienDoan\022\033.ThanhVienDoanDele" +
+      "teRequest\032\014.APIResponse\022:\n\026filterHSNVByM" +
+      "aDinhDanh\022\022.MaDinhDanhRequest\032\014.APIRespo" +
+      "nse\022B\n\030createByHoatDongThanhTra\022\030.HoatDo" +
+      "ngThanhTraRequest\032\014.APIResponse\022@\n\027creat" +
+      "eByThongBaoKetLuan\022\027.ThongBaoKetLuanRequ" +
+      "est\032\014.APIResponse\022:\n\024createByVuViecDonTh" +
+      "u\022\024.VuViecDonThuRequest\032\014.APIResponse\0226\n" +
+      "\022createByXuLyDonThu\022\022.XuLyDonThuRequest\032" +
+      "\014.APIResponseB\023\n\021com.fds.flex.grpcb\006prot" +
+      "o3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -3995,38 +6227,62 @@ public final class HoSoNghiepVuOuterClass {
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         }, assigner);
-    internal_static_AddDanhMucGiayToRequest_descriptor =
+    internal_static_HoatDongThanhTraRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_HoatDongThanhTraRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_HoatDongThanhTraRequest_descriptor,
+        new java.lang.String[] { "HoatDongThanhTraJSON", });
+    internal_static_VuViecDonThuRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_VuViecDonThuRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_VuViecDonThuRequest_descriptor,
+        new java.lang.String[] { "VuViecDonThuJSON", });
+    internal_static_XuLyDonThuRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_XuLyDonThuRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_XuLyDonThuRequest_descriptor,
+        new java.lang.String[] { "XuLyDonThuJSON", });
+    internal_static_ThongBaoKetLuanRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_ThongBaoKetLuanRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_ThongBaoKetLuanRequest_descriptor,
+        new java.lang.String[] { "ThongBaoKetLuanJSON", });
+    internal_static_AddDanhMucGiayToRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
     internal_static_AddDanhMucGiayToRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_AddDanhMucGiayToRequest_descriptor,
         new java.lang.String[] { "HoSoNghiepVuMaDinhDanh", "ContentJSON", });
     internal_static_MaDinhDanhRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_MaDinhDanhRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_MaDinhDanhRequest_descriptor,
         new java.lang.String[] { "HoSoNghiepVuMaDinhDanh", });
     internal_static_ThanhVienDoanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_ThanhVienDoanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_ThanhVienDoanRequest_descriptor,
         new java.lang.String[] { "HoSoNghiepVuMaDinhDanh", "ThanhVienDoanJSON", });
     internal_static_ThanhVienDoanDeleteRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_ThanhVienDoanDeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_ThanhVienDoanDeleteRequest_descriptor,
         new java.lang.String[] { "HoSoNghiepVuMaDinhDanh", "CanBoMaDinhDanh", });
     internal_static_APIResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_APIResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_APIResponse_descriptor,
         new java.lang.String[] { "Req", "Resp", "Status", "Message", });
     internal_static_Empty_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_Empty_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_Empty_descriptor,

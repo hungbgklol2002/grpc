@@ -7,6 +7,22 @@ service HoSoNghiepVu {
   rpc updateByHoatDongThanhTraThanhVienDoan(ThanhVienDoanRequest) returns (APIResponse);
   rpc deleteByHoatDongThanhTraThanhVienDoan(ThanhVienDoanDeleteRequest) returns (APIResponse);
   rpc filterHSNVByMaDinhDanh(MaDinhDanhRequest) returns (APIResponse);
+  rpc createByHoatDongThanhTra(HoatDongThanhTraRequest) returns (APIResponse);
+  rpc createByThongBaoKetLuan(ThongBaoKetLuanRequest) returns (APIResponse);
+  rpc createByVuViecDonThu(VuViecDonThuRequest) returns (APIResponse);
+  rpc createByXuLyDonThu(XuLyDonThuRequest) returns (APIResponse);
+}
+message HoatDongThanhTraRequest{
+  string hoatDongThanhTra_JSON = 1;
+}
+message VuViecDonThuRequest{
+  string vuViecDonThu_JSON = 1;
+}
+message XuLyDonThuRequest{
+  string xuLyDonThu_JSON = 1;
+}
+message ThongBaoKetLuanRequest{
+  string thongBaoKetLuan_JSON = 1;
 }
 message AddDanhMucGiayToRequest{
   string hoSoNghiepVu_MaDinhDanh = 1;
