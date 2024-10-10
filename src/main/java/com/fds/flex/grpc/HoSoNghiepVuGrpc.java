@@ -155,6 +155,134 @@ public final class HoSoNghiepVuGrpc {
      return getFilterHSNVByMaDinhDanhMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByHoatDongThanhTraMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createByHoatDongThanhTra",
+      requestType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.class,
+      responseType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByHoatDongThanhTraMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByHoatDongThanhTraMethod;
+    if ((getCreateByHoatDongThanhTraMethod = HoSoNghiepVuGrpc.getCreateByHoatDongThanhTraMethod) == null) {
+      synchronized (HoSoNghiepVuGrpc.class) {
+        if ((getCreateByHoatDongThanhTraMethod = HoSoNghiepVuGrpc.getCreateByHoatDongThanhTraMethod) == null) {
+          HoSoNghiepVuGrpc.getCreateByHoatDongThanhTraMethod = getCreateByHoatDongThanhTraMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "HoSoNghiepVu", "createByHoatDongThanhTra"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new HoSoNghiepVuMethodDescriptorSupplier("createByHoatDongThanhTra"))
+                  .build();
+          }
+        }
+     }
+     return getCreateByHoatDongThanhTraMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByThongBaoKetLuanMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createByThongBaoKetLuan",
+      requestType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.class,
+      responseType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByThongBaoKetLuanMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByThongBaoKetLuanMethod;
+    if ((getCreateByThongBaoKetLuanMethod = HoSoNghiepVuGrpc.getCreateByThongBaoKetLuanMethod) == null) {
+      synchronized (HoSoNghiepVuGrpc.class) {
+        if ((getCreateByThongBaoKetLuanMethod = HoSoNghiepVuGrpc.getCreateByThongBaoKetLuanMethod) == null) {
+          HoSoNghiepVuGrpc.getCreateByThongBaoKetLuanMethod = getCreateByThongBaoKetLuanMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "HoSoNghiepVu", "createByThongBaoKetLuan"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new HoSoNghiepVuMethodDescriptorSupplier("createByThongBaoKetLuan"))
+                  .build();
+          }
+        }
+     }
+     return getCreateByThongBaoKetLuanMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByVuViecDonThuMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createByVuViecDonThu",
+      requestType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.class,
+      responseType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByVuViecDonThuMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByVuViecDonThuMethod;
+    if ((getCreateByVuViecDonThuMethod = HoSoNghiepVuGrpc.getCreateByVuViecDonThuMethod) == null) {
+      synchronized (HoSoNghiepVuGrpc.class) {
+        if ((getCreateByVuViecDonThuMethod = HoSoNghiepVuGrpc.getCreateByVuViecDonThuMethod) == null) {
+          HoSoNghiepVuGrpc.getCreateByVuViecDonThuMethod = getCreateByVuViecDonThuMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "HoSoNghiepVu", "createByVuViecDonThu"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new HoSoNghiepVuMethodDescriptorSupplier("createByVuViecDonThu"))
+                  .build();
+          }
+        }
+     }
+     return getCreateByVuViecDonThuMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByXuLyDonThuMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createByXuLyDonThu",
+      requestType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.class,
+      responseType = com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest,
+      com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByXuLyDonThuMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> getCreateByXuLyDonThuMethod;
+    if ((getCreateByXuLyDonThuMethod = HoSoNghiepVuGrpc.getCreateByXuLyDonThuMethod) == null) {
+      synchronized (HoSoNghiepVuGrpc.class) {
+        if ((getCreateByXuLyDonThuMethod = HoSoNghiepVuGrpc.getCreateByXuLyDonThuMethod) == null) {
+          HoSoNghiepVuGrpc.getCreateByXuLyDonThuMethod = getCreateByXuLyDonThuMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest, com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "HoSoNghiepVu", "createByXuLyDonThu"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new HoSoNghiepVuMethodDescriptorSupplier("createByXuLyDonThu"))
+                  .build();
+          }
+        }
+     }
+     return getCreateByXuLyDonThuMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -210,6 +338,34 @@ public final class HoSoNghiepVuGrpc {
       asyncUnimplementedUnaryCall(getFilterHSNVByMaDinhDanhMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void createByHoatDongThanhTra(com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getCreateByHoatDongThanhTraMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void createByThongBaoKetLuan(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getCreateByThongBaoKetLuanMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void createByVuViecDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getCreateByVuViecDonThuMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void createByXuLyDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getCreateByXuLyDonThuMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -240,6 +396,34 @@ public final class HoSoNghiepVuGrpc {
                 com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest,
                 com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
                   this, METHODID_FILTER_HSNVBY_MA_DINH_DANH)))
+          .addMethod(
+            getCreateByHoatDongThanhTraMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest,
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
+                  this, METHODID_CREATE_BY_HOAT_DONG_THANH_TRA)))
+          .addMethod(
+            getCreateByThongBaoKetLuanMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest,
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
+                  this, METHODID_CREATE_BY_THONG_BAO_KET_LUAN)))
+          .addMethod(
+            getCreateByVuViecDonThuMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest,
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
+                  this, METHODID_CREATE_BY_VU_VIEC_DON_THU)))
+          .addMethod(
+            getCreateByXuLyDonThuMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest,
+                com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>(
+                  this, METHODID_CREATE_BY_XU_LY_DON_THU)))
           .build();
     }
   }
@@ -293,6 +477,38 @@ public final class HoSoNghiepVuGrpc {
       asyncUnaryCall(
           getChannel().newCall(getFilterHSNVByMaDinhDanhMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void createByHoatDongThanhTra(com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getCreateByHoatDongThanhTraMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void createByThongBaoKetLuan(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getCreateByThongBaoKetLuanMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void createByVuViecDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getCreateByVuViecDonThuMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void createByXuLyDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getCreateByXuLyDonThuMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -339,6 +555,34 @@ public final class HoSoNghiepVuGrpc {
     public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse filterHSNVByMaDinhDanh(com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest request) {
       return blockingUnaryCall(
           getChannel(), getFilterHSNVByMaDinhDanhMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse createByHoatDongThanhTra(com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getCreateByHoatDongThanhTraMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse createByThongBaoKetLuan(com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getCreateByThongBaoKetLuanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse createByVuViecDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getCreateByVuViecDonThuMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse createByXuLyDonThu(com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getCreateByXuLyDonThuMethod(), getCallOptions(), request);
     }
   }
 
@@ -391,12 +635,48 @@ public final class HoSoNghiepVuGrpc {
       return futureUnaryCall(
           getChannel().newCall(getFilterHSNVByMaDinhDanhMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> createByHoatDongThanhTra(
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getCreateByHoatDongThanhTraMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> createByThongBaoKetLuan(
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getCreateByThongBaoKetLuanMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> createByVuViecDonThu(
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getCreateByVuViecDonThuMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse> createByXuLyDonThu(
+        com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getCreateByXuLyDonThuMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_ADD_DANH_MUC_GIAY_TO = 0;
   private static final int METHODID_UPDATE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN = 1;
   private static final int METHODID_DELETE_BY_HOAT_DONG_THANH_TRA_THANH_VIEN_DOAN = 2;
   private static final int METHODID_FILTER_HSNVBY_MA_DINH_DANH = 3;
+  private static final int METHODID_CREATE_BY_HOAT_DONG_THANH_TRA = 4;
+  private static final int METHODID_CREATE_BY_THONG_BAO_KET_LUAN = 5;
+  private static final int METHODID_CREATE_BY_VU_VIEC_DON_THU = 6;
+  private static final int METHODID_CREATE_BY_XU_LY_DON_THU = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -429,6 +709,22 @@ public final class HoSoNghiepVuGrpc {
           break;
         case METHODID_FILTER_HSNVBY_MA_DINH_DANH:
           serviceImpl.filterHSNVByMaDinhDanh((com.fds.flex.grpc.HoSoNghiepVuOuterClass.MaDinhDanhRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_BY_HOAT_DONG_THANH_TRA:
+          serviceImpl.createByHoatDongThanhTra((com.fds.flex.grpc.HoSoNghiepVuOuterClass.HoatDongThanhTraRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_BY_THONG_BAO_KET_LUAN:
+          serviceImpl.createByThongBaoKetLuan((com.fds.flex.grpc.HoSoNghiepVuOuterClass.ThongBaoKetLuanRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_BY_VU_VIEC_DON_THU:
+          serviceImpl.createByVuViecDonThu((com.fds.flex.grpc.HoSoNghiepVuOuterClass.VuViecDonThuRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_BY_XU_LY_DON_THU:
+          serviceImpl.createByXuLyDonThu((com.fds.flex.grpc.HoSoNghiepVuOuterClass.XuLyDonThuRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.HoSoNghiepVuOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -496,6 +792,10 @@ public final class HoSoNghiepVuGrpc {
               .addMethod(getUpdateByHoatDongThanhTraThanhVienDoanMethod())
               .addMethod(getDeleteByHoatDongThanhTraThanhVienDoanMethod())
               .addMethod(getFilterHSNVByMaDinhDanhMethod())
+              .addMethod(getCreateByHoatDongThanhTraMethod())
+              .addMethod(getCreateByThongBaoKetLuanMethod())
+              .addMethod(getCreateByVuViecDonThuMethod())
+              .addMethod(getCreateByXuLyDonThuMethod())
               .build();
         }
       }
