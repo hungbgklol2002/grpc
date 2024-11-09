@@ -3141,13 +3141,14 @@ public final class ViTriChucDanhOuterClass {
       "(\t\"&\n\020FindByMDDRequest\022\022\n\nMaDinhDanh\030\001 \001" +
       "(\t\"I\n\013APIResponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002" +
       " \001(\t\022\016\n\006status\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n" +
-      "\005Empty2\335\001\n\rViTriChucDanh\022;\n\027findVaiTroSu" +
+      "\005Empty2\215\002\n\rViTriChucDanh\022;\n\027findVaiTroSu" +
       "DungByCanBo\022\022.MaDinhDanhRequest\032\014.APIRes" +
       "ponse\0223\n\020findByMaDinhDanh\022\021.FindByMDDReq" +
       "uest\032\014.APIResponse\022Z\n findCanBoByPhongBa" +
       "n_ChucVuCapBac\022(.FindCanBoByPhongBan_Chu" +
-      "cVuCapBacRequest\032\014.APIResponseB\023\n\021com.fd" +
-      "s.flex.grpcb\006proto3"
+      "cVuCapBacRequest\032\014.APIResponse\022.\n\013findBy" +
+      "CanBo\022\021.FindByMDDRequest\032\014.APIResponseB\023" +
+      "\n\021com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {

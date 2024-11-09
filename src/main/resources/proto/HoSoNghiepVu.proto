@@ -15,6 +15,9 @@ service HoSoNghiepVu {
 message HoatDongThanhTraRequest{
   string hoatDongThanhTra_JSON = 1;
 }
+message KhaoSatNamTinhHinhRequest{
+  string khaoSatNamTinhHinh_JSON = 1;
+}
 message VuViecDonThuRequest{
   string vuViecDonThu_JSON = 1;
 }

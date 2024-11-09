@@ -6,6 +6,7 @@ service ViTriChucDanh {
     rpc findVaiTroSuDungByCanBo(MaDinhDanhRequest) returns (APIResponse);
     rpc findByMaDinhDanh(FindByMDDRequest) returns (APIResponse);
     rpc findCanBoByPhongBan_ChucVuCapBac(FindCanBoByPhongBan_ChucVuCapBacRequest) returns (APIResponse);
+    rpc findByCanBo(FindByMDDRequest) returns (APIResponse);
 }
 message MaDinhDanhRequest {
     string MaDinhDanh = 1;
