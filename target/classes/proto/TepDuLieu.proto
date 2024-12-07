@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service TepDuLieu {
+    rpc activeTepDuLieu(MDDRequest) returns (APIResponse);
+    rpc createTepDuLieuByURL(URLRequest) returns (APIResponse);
+    rpc deleteTepDuLieu(MDDRequest) returns (APIResponse);
+}
+message MDDRequest {
+    string MaDinhDanh = 1;
+}
+message URLRequest {
+    string url = 1;
+    string urlBefore = 2;
+}
+
+message APIResponse{
+    string req = 1;
+    string resp = 2;
+    int32 status = 3;
+    string message = 4;
+}
+
+message Empty{
+}
