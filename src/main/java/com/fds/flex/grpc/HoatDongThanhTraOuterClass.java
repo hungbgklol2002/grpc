@@ -2584,14 +2584,15 @@ public final class HoatDongThanhTraOuterClass {
       "NVRequest\022\022\n\nmaDinhDanh\030\002 \001(\t\022\037\n\027hoSoNgh" +
       "iepVu_MaDinhDanh\030\003 \001(\t\"I\n\013APIResponse\022\013\n" +
       "\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005" +
-      "\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\355\001\n\020HoatDongT" +
+      "\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\242\002\n\020HoatDongT" +
       "hanhTra\0227\n\020addThamChieuHSNV\022\025.ThamChieuH" +
       "SNVRequest\032\014.APIResponse\022=\n\031getGiayToLuu" +
       "TruSoFromDTKT\022\022.MaDinhDanhRequest\032\014.APIR" +
       "esponse\022+\n\007getHSNV\022\022.MaDinhDanhRequest\032\014" +
       ".APIResponse\0224\n\020findByMaDinhDanh\022\022.MaDin" +
-      "hDanhRequest\032\014.APIResponseB\023\n\021com.fds.fl" +
-      "ex.grpcb\006proto3"
+      "hDanhRequest\032\014.APIResponse\0223\n\017checkPermi" +
+      "ssion\022\022.MaDinhDanhRequest\032\014.APIResponseB" +
+      "\023\n\021com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {

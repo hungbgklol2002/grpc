@@ -155,6 +155,38 @@ public final class ThongBaoKetLuanGrpc {
      return getFindByMaDinhDanhMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest,
+      com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> getCheckPermissionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "checkPermission",
+      requestType = com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest.class,
+      responseType = com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest,
+      com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> getCheckPermissionMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest, com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> getCheckPermissionMethod;
+    if ((getCheckPermissionMethod = ThongBaoKetLuanGrpc.getCheckPermissionMethod) == null) {
+      synchronized (ThongBaoKetLuanGrpc.class) {
+        if ((getCheckPermissionMethod = ThongBaoKetLuanGrpc.getCheckPermissionMethod) == null) {
+          ThongBaoKetLuanGrpc.getCheckPermissionMethod = getCheckPermissionMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest, com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "ThongBaoKetLuan", "checkPermission"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new ThongBaoKetLuanMethodDescriptorSupplier("checkPermission"))
+                  .build();
+          }
+        }
+     }
+     return getCheckPermissionMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -210,6 +242,13 @@ public final class ThongBaoKetLuanGrpc {
       asyncUnimplementedUnaryCall(getFindByMaDinhDanhMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void checkPermission(com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getCheckPermissionMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -240,6 +279,13 @@ public final class ThongBaoKetLuanGrpc {
                 com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest,
                 com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse>(
                   this, METHODID_FIND_BY_MA_DINH_DANH)))
+          .addMethod(
+            getCheckPermissionMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest,
+                com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse>(
+                  this, METHODID_CHECK_PERMISSION)))
           .build();
     }
   }
@@ -293,6 +339,14 @@ public final class ThongBaoKetLuanGrpc {
       asyncUnaryCall(
           getChannel().newCall(getFindByMaDinhDanhMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void checkPermission(com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getCheckPermissionMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -339,6 +393,13 @@ public final class ThongBaoKetLuanGrpc {
     public com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse findByMaDinhDanh(com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest request) {
       return blockingUnaryCall(
           getChannel(), getFindByMaDinhDanhMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse checkPermission(com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getCheckPermissionMethod(), getCallOptions(), request);
     }
   }
 
@@ -391,12 +452,21 @@ public final class ThongBaoKetLuanGrpc {
       return futureUnaryCall(
           getChannel().newCall(getFindByMaDinhDanhMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse> checkPermission(
+        com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getCheckPermissionMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_ADD_THAM_CHIEU_HSNV = 0;
   private static final int METHODID_GET_GIAY_TO_LUU_TRU_SO_FROM_KLTKTBY_DOAN_TKT = 1;
   private static final int METHODID_FILTER_THONG_BAO_KET_LUAN_BY_DOI_TUONG_KET_LUAN = 2;
   private static final int METHODID_FIND_BY_MA_DINH_DANH = 3;
+  private static final int METHODID_CHECK_PERMISSION = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -429,6 +499,10 @@ public final class ThongBaoKetLuanGrpc {
           break;
         case METHODID_FIND_BY_MA_DINH_DANH:
           serviceImpl.findByMaDinhDanh((com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_CHECK_PERMISSION:
+          serviceImpl.checkPermission((com.fds.flex.grpc.ThongBaoKetLuanOuterClass.MDDRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.ThongBaoKetLuanOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -496,6 +570,7 @@ public final class ThongBaoKetLuanGrpc {
               .addMethod(getGetGiayToLuuTruSoFromKLTKTByDoanTKTMethod())
               .addMethod(getFilterThongBaoKetLuanByDoiTuongKetLuanMethod())
               .addMethod(getFindByMaDinhDanhMethod())
+              .addMethod(getCheckPermissionMethod())
               .build();
         }
       }

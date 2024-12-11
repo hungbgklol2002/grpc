@@ -3140,15 +3140,16 @@ public final class ThongBaoKetLuanOuterClass {
       "hamChieuHSNVRequest\022\022\n\nmaDinhDanh\030\002 \001(\t\022" +
       "\037\n\027hoSoNghiepVu_MaDinhDanh\030\003 \001(\t\"I\n\013APIR" +
       "esponse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006st" +
-      "atus\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\216\002\n" +
+      "atus\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\274\002\n" +
       "\017ThongBaoKetLuan\0227\n\020addThamChieuHSNV\022\025.T" +
       "hamChieuHSNVRequest\032\014.APIResponse\022G\n#get" +
       "GiayToLuuTruSoFromKLTKTByDoanTKT\022\022.MaDin" +
       "hDanhRequest\032\014.APIResponse\022J\n&filterThon" +
       "gBaoKetLuanByDoiTuongKetLuan\022\022.MaDinhDan" +
       "hRequest\032\014.APIResponse\022-\n\020findByMaDinhDa" +
-      "nh\022\013.MDDRequest\032\014.APIResponseB\023\n\021com.fds" +
-      ".flex.grpcb\006proto3"
+      "nh\022\013.MDDRequest\032\014.APIResponse\022,\n\017checkPe" +
+      "rmission\022\013.MDDRequest\032\014.APIResponseB\023\n\021c" +
+      "om.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
