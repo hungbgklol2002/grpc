@@ -4,6 +4,15 @@ option java_package = "com.fds.flex.grpc";
 
 service BoNhiemViTri {
     rpc getByCanBoMaDinhDanh(MaDinhDanhRequest) returns (APIResponse);
+    rpc findCanBoByPhongBan_ChucVuCapBac(FindCanBoByPhongBan_ChucVuCapBacRequest) returns (APIResponse);
+    rpc findByCanBo(FindByMDDRequest) returns (APIResponse);
+}
+message FindCanBoByPhongBan_ChucVuCapBacRequest {
+    string phongBan_MaDinhDanh = 1;
+    string chucVuCapBac_MaMuc = 2;
+}
+message FindByMDDRequest {
+    string MaDinhDanh = 1;
 }
 message MaDinhDanhRequest {
     string canBo_MaDinhDanh = 1;

@@ -59,6 +59,70 @@ public final class BoNhiemViTriGrpc {
      return getGetByCanBoMaDinhDanhMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest,
+      com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindCanBoByPhongBanChucVuCapBacMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "findCanBoByPhongBan_ChucVuCapBac",
+      requestType = com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest.class,
+      responseType = com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest,
+      com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindCanBoByPhongBanChucVuCapBacMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest, com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindCanBoByPhongBanChucVuCapBacMethod;
+    if ((getFindCanBoByPhongBanChucVuCapBacMethod = BoNhiemViTriGrpc.getFindCanBoByPhongBanChucVuCapBacMethod) == null) {
+      synchronized (BoNhiemViTriGrpc.class) {
+        if ((getFindCanBoByPhongBanChucVuCapBacMethod = BoNhiemViTriGrpc.getFindCanBoByPhongBanChucVuCapBacMethod) == null) {
+          BoNhiemViTriGrpc.getFindCanBoByPhongBanChucVuCapBacMethod = getFindCanBoByPhongBanChucVuCapBacMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest, com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "BoNhiemViTri", "findCanBoByPhongBan_ChucVuCapBac"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new BoNhiemViTriMethodDescriptorSupplier("findCanBoByPhongBan_ChucVuCapBac"))
+                  .build();
+          }
+        }
+     }
+     return getFindCanBoByPhongBanChucVuCapBacMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest,
+      com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindByCanBoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "findByCanBo",
+      requestType = com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest.class,
+      responseType = com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest,
+      com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindByCanBoMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest, com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> getFindByCanBoMethod;
+    if ((getFindByCanBoMethod = BoNhiemViTriGrpc.getFindByCanBoMethod) == null) {
+      synchronized (BoNhiemViTriGrpc.class) {
+        if ((getFindByCanBoMethod = BoNhiemViTriGrpc.getFindByCanBoMethod) == null) {
+          BoNhiemViTriGrpc.getFindByCanBoMethod = getFindByCanBoMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest, com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "BoNhiemViTri", "findByCanBo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new BoNhiemViTriMethodDescriptorSupplier("findByCanBo"))
+                  .build();
+          }
+        }
+     }
+     return getFindByCanBoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -93,6 +157,20 @@ public final class BoNhiemViTriGrpc {
       asyncUnimplementedUnaryCall(getGetByCanBoMaDinhDanhMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void findCanBoByPhongBanChucVuCapBac(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getFindCanBoByPhongBanChucVuCapBacMethod(), responseObserver);
+    }
+
+    /**
+     */
+    public void findByCanBo(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getFindByCanBoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -102,6 +180,20 @@ public final class BoNhiemViTriGrpc {
                 com.fds.flex.grpc.BoNhiemViTriOuterClass.MaDinhDanhRequest,
                 com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>(
                   this, METHODID_GET_BY_CAN_BO_MA_DINH_DANH)))
+          .addMethod(
+            getFindCanBoByPhongBanChucVuCapBacMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest,
+                com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>(
+                  this, METHODID_FIND_CAN_BO_BY_PHONG_BAN_CHUC_VU_CAP_BAC)))
+          .addMethod(
+            getFindByCanBoMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest,
+                com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>(
+                  this, METHODID_FIND_BY_CAN_BO)))
           .build();
     }
   }
@@ -131,6 +223,22 @@ public final class BoNhiemViTriGrpc {
       asyncUnaryCall(
           getChannel().newCall(getGetByCanBoMaDinhDanhMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void findCanBoByPhongBanChucVuCapBac(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getFindCanBoByPhongBanChucVuCapBacMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void findByCanBo(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getFindByCanBoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -156,6 +264,20 @@ public final class BoNhiemViTriGrpc {
     public com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse getByCanBoMaDinhDanh(com.fds.flex.grpc.BoNhiemViTriOuterClass.MaDinhDanhRequest request) {
       return blockingUnaryCall(
           getChannel(), getGetByCanBoMaDinhDanhMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse findCanBoByPhongBanChucVuCapBac(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getFindCanBoByPhongBanChucVuCapBacMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse findByCanBo(com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getFindByCanBoMethod(), getCallOptions(), request);
     }
   }
 
@@ -184,9 +306,27 @@ public final class BoNhiemViTriGrpc {
       return futureUnaryCall(
           getChannel().newCall(getGetByCanBoMaDinhDanhMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> findCanBoByPhongBanChucVuCapBac(
+        com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getFindCanBoByPhongBanChucVuCapBacMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse> findByCanBo(
+        com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getFindByCanBoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_BY_CAN_BO_MA_DINH_DANH = 0;
+  private static final int METHODID_FIND_CAN_BO_BY_PHONG_BAN_CHUC_VU_CAP_BAC = 1;
+  private static final int METHODID_FIND_BY_CAN_BO = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -207,6 +347,14 @@ public final class BoNhiemViTriGrpc {
       switch (methodId) {
         case METHODID_GET_BY_CAN_BO_MA_DINH_DANH:
           serviceImpl.getByCanBoMaDinhDanh((com.fds.flex.grpc.BoNhiemViTriOuterClass.MaDinhDanhRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_FIND_CAN_BO_BY_PHONG_BAN_CHUC_VU_CAP_BAC:
+          serviceImpl.findCanBoByPhongBanChucVuCapBac((com.fds.flex.grpc.BoNhiemViTriOuterClass.FindCanBoByPhongBan_ChucVuCapBacRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_FIND_BY_CAN_BO:
+          serviceImpl.findByCanBo((com.fds.flex.grpc.BoNhiemViTriOuterClass.FindByMDDRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.BoNhiemViTriOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -271,6 +419,8 @@ public final class BoNhiemViTriGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new BoNhiemViTriFileDescriptorSupplier())
               .addMethod(getGetByCanBoMaDinhDanhMethod())
+              .addMethod(getFindCanBoByPhongBanChucVuCapBacMethod())
+              .addMethod(getFindByCanBoMethod())
               .build();
         }
       }

@@ -1,0 +1,117 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service HoSoDichVuCong {
+  rpc getHoSoDichVuCong(GetHSDVCRequest) returns (APIResponse);
+  rpc updateTrangThai(UpdateTrangThaiRequest) returns (APIResponse);
+  rpc addBoSungHoSo(CreateBSHSRequest) returns (APIResponse);
+  rpc addGiayToKetQua(CreateGTKQRequest) returns (APIResponse);
+  rpc kySoGiayToKetQua(CreateGTKQRequest) returns (APIResponse);
+  rpc addGiayToHanhChinh(CreateGTHCRequest) returns (APIResponse);
+  rpc updateBoSungHoSo(UpdateBSHSRequest) returns (APIResponse);
+  rpc updateNgayTiepNhan(UpdateNgayTiepNhanRequest) returns (APIResponse);
+  rpc updateHinhThucTraHoSo(UpdateHinhThucTraHoSoRequest) returns (APIResponse);
+  rpc choPhepCongDanXemGTHC(XemGTHCRequest)   returns (APIResponse);
+  rpc choPhepCongDanXemBSHS(XemBSHSRequest)   returns (APIResponse);
+  rpc choPhepCongDanXemGTKQ(XemGTKQRequest)   returns (APIResponse);
+  rpc updateTrangThaiBoSung(UpdateTrangThaiBoSungRequest) returns (APIResponse);
+  rpc updateHoSoDichVuCong(UpdateHoSoDVCRequest) returns (APIResponse);
+  rpc updateNgayHenTra(UpdateNgayHenTraRequest) returns (APIResponse);
+  rpc updateNgayTuChoi(UpdateNgayTuChoiRequest) returns (APIResponse);
+  rpc updateNgayTra(UpdateNgayTraRequest) returns (APIResponse);
+  rpc updateNgayKetThucXuLy(UpdateNgayKetThucXuLyRequest) returns (APIResponse);
+  rpc createGiaHanHenTra(CreateGiaHanHenTraRequest) returns (APIResponse);
+}
+message UpdateTrangThaiRequest {
+  string maHoSo = 1;
+  string trangThaiHoSo_MaMuc = 2;
+  string trangThaiHoSo_TenMuc = 3;
+  string nguoiXuLy = 4;
+  string chucDanh = 5;
+  string noiDungXuLy = 6;
+  string trangThai = 7;
+  string ngayBatDau = 8;
+  string ngayKetThucTheoQuyDinh = 9;
+  string ghiChuXuLy = 10;
+  string thoiHanXuLy = 11;
+  string hienThiChoCongDan = 12;
+  string maHanhDong = 13;
+}
+message UpdateHoSoDVCRequest {
+  string id = 1;
+  string body = 2;
+}
+message UpdateNgayHenTraRequest {
+  string id = 1;
+  string ngayHenTra = 2;
+}
+message UpdateNgayKetThucXuLyRequest {
+  string id = 1;
+  string ngayKetThucXuLy = 2;
+}
+message UpdateNgayTraRequest {
+  string id = 1;
+  string ngayTra = 2;
+}
+message UpdateNgayTuChoiRequest {
+  string id = 1;
+  string ngayTuChoi = 2;
+}
+message UpdateNgayTiepNhanRequest {
+  string maHoSo = 1;
+  string ngayTiepNhan = 2;
+}
+message CreateGTKQRequest {
+  string id = 1;
+  string body = 2;
+}
+message CreateGTHCRequest {
+  string id = 1;
+  string body = 2;
+}
+message CreateBSHSRequest {
+  string maHoSo = 1;
+  string noiDungBoSung = 2;
+  string hienThiChoCongDan = 3;
+  string payload = 4;
+}
+message XemBSHSRequest {
+  string maHoSo = 1;
+}message XemGTKQRequest {
+  string maHoSo = 1;
+}message XemGTHCRequest {
+  string maHoSo = 1;
+}message UpdateHinhThucTraHoSoRequest {
+  string maHoSo = 1;
+  string hinhThucTraHoSo_MaMuc = 2;
+  string hinhThucTraHoSo_TenMuc = 3;
+}
+message UpdateBSHSRequest {
+  string maHoSo = 1;
+  string ngayTiepNhan = 2;
+  string ngayHenTraMoi = 3;
+  string trangThaiBoSung = 4;
+}
+message CreateGiaHanHenTraRequest {
+  string id = 1;
+  string ngayHenTraTruoc = 2;
+  string ngayHenTraMoi = 3;
+}
+message UpdateTrangThaiBoSungRequest {
+  string maHoSo = 1;
+  string trangThaiBoSung = 2;
+}
+message GetHSDVCRequest {
+  string maHoSo = 1;
+}
+
+message APIResponse{
+  string req = 1;
+  string resp = 2;
+  int32 status = 3;
+  string message = 4;
+}
+
+message Empty{
+}
