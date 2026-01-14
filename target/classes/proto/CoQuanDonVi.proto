@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service CoQuanDonVi {
+    rpc findByMaDinhDanh(FindByMDDRequest) returns (APIResponse);
+    rpc getPhanLoaiCacCap(FindByMDDRequest) returns (APIResponse);
+    rpc syncCoQuanDonVi(SyncRequest) returns (APIResponse);
+    rpc getAll(Empty) returns (APIResponse);
+    rpc getCoQuanTheoPhanVungTruyCap(Empty) returns (APIResponse);
+}
+message FindByMDDRequest {
+    string MaDinhDanh = 1;
+}
+message SyncRequest {
+    string MaDinhDanh = 1;
+    string body = 2;
+}
+
+message APIResponse{
+    string req = 1;
+    string resp = 2;
+    int32 status = 3;
+    string message = 4;
+}
+
+message Empty{
+}

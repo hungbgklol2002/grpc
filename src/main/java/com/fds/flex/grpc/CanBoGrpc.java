@@ -123,6 +123,38 @@ public final class CanBoGrpc {
      return getFindByMaDinhDanhAndMaPhienBanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest,
+      com.fds.flex.grpc.CanBoOuterClass.APIResponse> getAddCanBoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "addCanBo",
+      requestType = com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.class,
+      responseType = com.fds.flex.grpc.CanBoOuterClass.APIResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest,
+      com.fds.flex.grpc.CanBoOuterClass.APIResponse> getAddCanBoMethod() {
+    io.grpc.MethodDescriptor<com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest, com.fds.flex.grpc.CanBoOuterClass.APIResponse> getAddCanBoMethod;
+    if ((getAddCanBoMethod = CanBoGrpc.getAddCanBoMethod) == null) {
+      synchronized (CanBoGrpc.class) {
+        if ((getAddCanBoMethod = CanBoGrpc.getAddCanBoMethod) == null) {
+          CanBoGrpc.getAddCanBoMethod = getAddCanBoMethod = 
+              io.grpc.MethodDescriptor.<com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest, com.fds.flex.grpc.CanBoOuterClass.APIResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(
+                  "CanBo", "addCanBo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.fds.flex.grpc.CanBoOuterClass.APIResponse.getDefaultInstance()))
+                  .setSchemaDescriptor(new CanBoMethodDescriptorSupplier("addCanBo"))
+                  .build();
+          }
+        }
+     }
+     return getAddCanBoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -171,6 +203,13 @@ public final class CanBoGrpc {
       asyncUnimplementedUnaryCall(getFindByMaDinhDanhAndMaPhienBanMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void addCanBo(com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CanBoOuterClass.APIResponse> responseObserver) {
+      asyncUnimplementedUnaryCall(getAddCanBoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -194,6 +233,13 @@ public final class CanBoGrpc {
                 com.fds.flex.grpc.CanBoOuterClass.FindByMDD_MPBRequest,
                 com.fds.flex.grpc.CanBoOuterClass.APIResponse>(
                   this, METHODID_FIND_BY_MA_DINH_DANH_AND_MA_PHIEN_BAN)))
+          .addMethod(
+            getAddCanBoMethod(),
+            asyncUnaryCall(
+              new MethodHandlers<
+                com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest,
+                com.fds.flex.grpc.CanBoOuterClass.APIResponse>(
+                  this, METHODID_ADD_CAN_BO)))
           .build();
     }
   }
@@ -239,6 +285,14 @@ public final class CanBoGrpc {
       asyncUnaryCall(
           getChannel().newCall(getFindByMaDinhDanhAndMaPhienBanMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void addCanBo(com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest request,
+        io.grpc.stub.StreamObserver<com.fds.flex.grpc.CanBoOuterClass.APIResponse> responseObserver) {
+      asyncUnaryCall(
+          getChannel().newCall(getAddCanBoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -278,6 +332,13 @@ public final class CanBoGrpc {
     public com.fds.flex.grpc.CanBoOuterClass.APIResponse findByMaDinhDanhAndMaPhienBan(com.fds.flex.grpc.CanBoOuterClass.FindByMDD_MPBRequest request) {
       return blockingUnaryCall(
           getChannel(), getFindByMaDinhDanhAndMaPhienBanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.fds.flex.grpc.CanBoOuterClass.APIResponse addCanBo(com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest request) {
+      return blockingUnaryCall(
+          getChannel(), getAddCanBoMethod(), getCallOptions(), request);
     }
   }
 
@@ -322,11 +383,20 @@ public final class CanBoGrpc {
       return futureUnaryCall(
           getChannel().newCall(getFindByMaDinhDanhAndMaPhienBanMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.fds.flex.grpc.CanBoOuterClass.APIResponse> addCanBo(
+        com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest request) {
+      return futureUnaryCall(
+          getChannel().newCall(getAddCanBoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_FIND_BY_MA_DINH_DANH = 0;
   private static final int METHODID_CHANGE_LOGS = 1;
   private static final int METHODID_FIND_BY_MA_DINH_DANH_AND_MA_PHIEN_BAN = 2;
+  private static final int METHODID_ADD_CAN_BO = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -355,6 +425,10 @@ public final class CanBoGrpc {
           break;
         case METHODID_FIND_BY_MA_DINH_DANH_AND_MA_PHIEN_BAN:
           serviceImpl.findByMaDinhDanhAndMaPhienBan((com.fds.flex.grpc.CanBoOuterClass.FindByMDD_MPBRequest) request,
+              (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CanBoOuterClass.APIResponse>) responseObserver);
+          break;
+        case METHODID_ADD_CAN_BO:
+          serviceImpl.addCanBo((com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest) request,
               (io.grpc.stub.StreamObserver<com.fds.flex.grpc.CanBoOuterClass.APIResponse>) responseObserver);
           break;
         default:
@@ -421,6 +495,7 @@ public final class CanBoGrpc {
               .addMethod(getFindByMaDinhDanhMethod())
               .addMethod(getChangeLogsMethod())
               .addMethod(getFindByMaDinhDanhAndMaPhienBanMethod())
+              .addMethod(getAddCanBoMethod())
               .build();
         }
       }

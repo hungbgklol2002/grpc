@@ -6,9 +6,16 @@ service CanBo {
   rpc findByMaDinhDanh(FindByMDDRequest) returns (APIResponse);
   rpc changeLogs(changeLogsRequest) returns (APIResponse);
   rpc findByMaDinhDanhAndMaPhienBan(FindByMDD_MPBRequest) returns (APIResponse);
+  rpc addCanBo (AddCanBoRequest) returns (APIResponse);
+}
+
+message AddCanBoRequest {
+  string maDinhDanh = 1;
+  string hoVaTen = 2;
 }
 message FindByMDDRequest {
   string MaDinhDanh = 1;
+  string tenGoi=2;
 }message FindByMDD_MPBRequest {
   string MaDinhDanh = 1;
   string MaPhienBan = 2;

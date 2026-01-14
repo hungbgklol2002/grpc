@@ -9,8 +9,5 @@
         <module name="flex-grpc" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="flex-grpc" target="1.8" />
-    </bytecodeTargetLevel>
   </component>
 </project>

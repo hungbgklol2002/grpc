@@ -1,0 +1,67 @@
+syntax = "proto3";
+
+option java_package = "com.fds.flex.grpc";
+
+service GiayToLuuTruSo {
+  rpc create(CreateObjectRequest) returns (APIResponse);
+  rpc update(UpdateObjectRequest) returns (APIResponse);
+  rpc delete(DeleteObjectRequest) returns (APIResponse);
+  rpc detail(DetailObjectRequest) returns (APIResponse);
+  rpc findByGTTCCN(FindByGTTCCNRequest) returns (APIResponse);
+  rpc updateSoLanTaiSuDung(UpdateSoLanTaiSuDungRequest) returns (APIResponse);
+  rpc findByMaDinhDanh(FindByMaDinhDanhRequest) returns (APIResponse);
+  rpc createWithDoanThanhTra(DoanThanhTraRequest) returns (APIResponse);
+  rpc updateTepDuLieuByDoanThanhTra(TepDuLieuRequest) returns (APIResponse);
+  rpc createWithKetLuanThanhKiemTra(KetLuanThanhTraRequest) returns (APIResponse);
+
+}
+message DoanThanhTraRequest{
+  string doanThanhTra_JSON = 1;
+}
+message TepDuLieuRequest{
+  string maDinhDanhGTLTS = 1;
+  string maDinhDanhTDL_OLD = 2;
+  string tepDuLieu_JSON = 3;
+}
+message KetLuanThanhTraRequest{
+  string ketLuanThanhTra_JSON = 1;
+}
+message CreateObjectRequest {
+  string entity = 1;
+}
+message DeleteObjectRequest {
+  string maDinhDanh = 1;
+  string trangThaiDuLieu = 2;
+}
+message DetailObjectRequest {
+  string maDinhDanh = 1;
+  string trangThaiDuLieu = 2;
+}
+message UpdateObjectRequest {
+  string maDinhDanh = 1;
+  string currentStatus = 2;
+  string nextStatus = 3;
+  string entity = 4;
+}
+message FindByGTTCCNRequest {
+  string giayToCaNhanToChuc_maDinhDanh = 1;
+  string trangThaiDuLieu = 2;
+}
+message UpdateSoLanTaiSuDungRequest {
+  string giayToCaNhanToChuc_maDinhDanh = 1;
+  string soLanTaiSuDung = 2;
+}
+message FindByMaDinhDanhRequest {
+  string maDinhDanh = 1;
+  string trangThaiDuLieu = 2;
+}
+
+message APIResponse{
+  string req = 1;
+  string resp = 2;
+  int32 status = 3;
+  string message = 4;
+}
+
+message Empty{
+}

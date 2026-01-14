@@ -14,6 +14,693 @@ public final class CanBoOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface AddCanBoRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:AddCanBoRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string maDinhDanh = 1;</code>
+     */
+    java.lang.String getMaDinhDanh();
+    /**
+     * <code>string maDinhDanh = 1;</code>
+     */
+    com.google.protobuf.ByteString
+        getMaDinhDanhBytes();
+
+    /**
+     * <code>string hoVaTen = 2;</code>
+     */
+    java.lang.String getHoVaTen();
+    /**
+     * <code>string hoVaTen = 2;</code>
+     */
+    com.google.protobuf.ByteString
+        getHoVaTenBytes();
+  }
+  /**
+   * Protobuf type {@code AddCanBoRequest}
+   */
+  public  static final class AddCanBoRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:AddCanBoRequest)
+      AddCanBoRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AddCanBoRequest.newBuilder() to construct.
+    private AddCanBoRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AddCanBoRequest() {
+      maDinhDanh_ = "";
+      hoVaTen_ = "";
+    }
+
+    @java.lang.Override
+    public final com.google.protobuf.UnknownFieldSet
+    getUnknownFields() {
+      return this.unknownFields;
+    }
+    private AddCanBoRequest(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      this();
+      if (extensionRegistry == null) {
+        throw new java.lang.NullPointerException();
+      }
+      int mutable_bitField0_ = 0;
+      com.google.protobuf.UnknownFieldSet.Builder unknownFields =
+          com.google.protobuf.UnknownFieldSet.newBuilder();
+      try {
+        boolean done = false;
+        while (!done) {
+          int tag = input.readTag();
+          switch (tag) {
+            case 0:
+              done = true;
+              break;
+            case 10: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              maDinhDanh_ = s;
+              break;
+            }
+            case 18: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              hoVaTen_ = s;
+              break;
+            }
+            default: {
+              if (!parseUnknownFieldProto3(
+                  input, unknownFields, extensionRegistry, tag)) {
+                done = true;
+              }
+              break;
+            }
+          }
+        }
+      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+        throw e.setUnfinishedMessage(this);
+      } catch (java.io.IOException e) {
+        throw new com.google.protobuf.InvalidProtocolBufferException(
+            e).setUnfinishedMessage(this);
+      } finally {
+        this.unknownFields = unknownFields.build();
+        makeExtensionsImmutable();
+      }
+    }
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return com.fds.flex.grpc.CanBoOuterClass.internal_static_AddCanBoRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return com.fds.flex.grpc.CanBoOuterClass.internal_static_AddCanBoRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.class, com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.Builder.class);
+    }
+
+    public static final int MADINHDANH_FIELD_NUMBER = 1;
+    private volatile java.lang.Object maDinhDanh_;
+    /**
+     * <code>string maDinhDanh = 1;</code>
+     */
+    public java.lang.String getMaDinhDanh() {
+      java.lang.Object ref = maDinhDanh_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        maDinhDanh_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string maDinhDanh = 1;</code>
+     */
+    public com.google.protobuf.ByteString
+        getMaDinhDanhBytes() {
+      java.lang.Object ref = maDinhDanh_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        maDinhDanh_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOVATEN_FIELD_NUMBER = 2;
+    private volatile java.lang.Object hoVaTen_;
+    /**
+     * <code>string hoVaTen = 2;</code>
+     */
+    public java.lang.String getHoVaTen() {
+      java.lang.Object ref = hoVaTen_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hoVaTen_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string hoVaTen = 2;</code>
+     */
+    public com.google.protobuf.ByteString
+        getHoVaTenBytes() {
+      java.lang.Object ref = hoVaTen_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hoVaTen_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!getMaDinhDanhBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, maDinhDanh_);
+      }
+      if (!getHoVaTenBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, hoVaTen_);
+      }
+      unknownFields.writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!getMaDinhDanhBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, maDinhDanh_);
+      }
+      if (!getHoVaTenBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, hoVaTen_);
+      }
+      size += unknownFields.getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest)) {
+        return super.equals(obj);
+      }
+      com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest other = (com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest) obj;
+
+      boolean result = true;
+      result = result && getMaDinhDanh()
+          .equals(other.getMaDinhDanh());
+      result = result && getHoVaTen()
+          .equals(other.getHoVaTen());
+      result = result && unknownFields.equals(other.unknownFields);
+      return result;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MADINHDANH_FIELD_NUMBER;
+      hash = (53 * hash) + getMaDinhDanh().hashCode();
+      hash = (37 * hash) + HOVATEN_FIELD_NUMBER;
+      hash = (53 * hash) + getHoVaTen().hashCode();
+      hash = (29 * hash) + unknownFields.hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code AddCanBoRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:AddCanBoRequest)
+        com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return com.fds.flex.grpc.CanBoOuterClass.internal_static_AddCanBoRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return com.fds.flex.grpc.CanBoOuterClass.internal_static_AddCanBoRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.class, com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.Builder.class);
+      }
+
+      // Construct using com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessageV3
+                .alwaysUseFieldBuilders) {
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        maDinhDanh_ = "";
+
+        hoVaTen_ = "";
+
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return com.fds.flex.grpc.CanBoOuterClass.internal_static_AddCanBoRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest getDefaultInstanceForType() {
+        return com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest build() {
+        com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest buildPartial() {
+        com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest result = new com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest(this);
+        result.maDinhDanh_ = maDinhDanh_;
+        result.hoVaTen_ = hoVaTen_;
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return (Builder) super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return (Builder) super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return (Builder) super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return (Builder) super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return (Builder) super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest) {
+          return mergeFrom((com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest other) {
+        if (other == com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest.getDefaultInstance()) return this;
+        if (!other.getMaDinhDanh().isEmpty()) {
+          maDinhDanh_ = other.maDinhDanh_;
+          onChanged();
+        }
+        if (!other.getHoVaTen().isEmpty()) {
+          hoVaTen_ = other.hoVaTen_;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.unknownFields);
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest parsedMessage = null;
+        try {
+          parsedMessage = PARSER.parsePartialFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          parsedMessage = (com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest) e.getUnfinishedMessage();
+          throw e.unwrapIOException();
+        } finally {
+          if (parsedMessage != null) {
+            mergeFrom(parsedMessage);
+          }
+        }
+        return this;
+      }
+
+      private java.lang.Object maDinhDanh_ = "";
+      /**
+       * <code>string maDinhDanh = 1;</code>
+       */
+      public java.lang.String getMaDinhDanh() {
+        java.lang.Object ref = maDinhDanh_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          maDinhDanh_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string maDinhDanh = 1;</code>
+       */
+      public com.google.protobuf.ByteString
+          getMaDinhDanhBytes() {
+        java.lang.Object ref = maDinhDanh_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          maDinhDanh_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string maDinhDanh = 1;</code>
+       */
+      public Builder setMaDinhDanh(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        maDinhDanh_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string maDinhDanh = 1;</code>
+       */
+      public Builder clearMaDinhDanh() {
+        
+        maDinhDanh_ = getDefaultInstance().getMaDinhDanh();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string maDinhDanh = 1;</code>
+       */
+      public Builder setMaDinhDanhBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        maDinhDanh_ = value;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hoVaTen_ = "";
+      /**
+       * <code>string hoVaTen = 2;</code>
+       */
+      public java.lang.String getHoVaTen() {
+        java.lang.Object ref = hoVaTen_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hoVaTen_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string hoVaTen = 2;</code>
+       */
+      public com.google.protobuf.ByteString
+          getHoVaTenBytes() {
+        java.lang.Object ref = hoVaTen_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hoVaTen_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string hoVaTen = 2;</code>
+       */
+      public Builder setHoVaTen(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        hoVaTen_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoVaTen = 2;</code>
+       */
+      public Builder clearHoVaTen() {
+        
+        hoVaTen_ = getDefaultInstance().getHoVaTen();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string hoVaTen = 2;</code>
+       */
+      public Builder setHoVaTenBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        hoVaTen_ = value;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFieldsProto3(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:AddCanBoRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:AddCanBoRequest)
+    private static final com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest();
+    }
+
+    public static com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AddCanBoRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AddCanBoRequest>() {
+      @java.lang.Override
+      public AddCanBoRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return new AddCanBoRequest(input, extensionRegistry);
+      }
+    };
+
+    public static com.google.protobuf.Parser<AddCanBoRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AddCanBoRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.fds.flex.grpc.CanBoOuterClass.AddCanBoRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface FindByMDDRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:FindByMDDRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -27,6 +714,16 @@ public final class CanBoOuterClass {
      */
     com.google.protobuf.ByteString
         getMaDinhDanhBytes();
+
+    /**
+     * <code>string tenGoi = 2;</code>
+     */
+    java.lang.String getTenGoi();
+    /**
+     * <code>string tenGoi = 2;</code>
+     */
+    com.google.protobuf.ByteString
+        getTenGoiBytes();
   }
   /**
    * Protobuf type {@code FindByMDDRequest}
@@ -42,6 +739,7 @@ public final class CanBoOuterClass {
     }
     private FindByMDDRequest() {
       maDinhDanh_ = "";
+      tenGoi_ = "";
     }
 
     @java.lang.Override
@@ -72,6 +770,12 @@ public final class CanBoOuterClass {
               java.lang.String s = input.readStringRequireUtf8();
 
               maDinhDanh_ = s;
+              break;
+            }
+            case 18: {
+              java.lang.String s = input.readStringRequireUtf8();
+
+              tenGoi_ = s;
               break;
             }
             default: {
@@ -140,6 +844,40 @@ public final class CanBoOuterClass {
       }
     }
 
+    public static final int TENGOI_FIELD_NUMBER = 2;
+    private volatile java.lang.Object tenGoi_;
+    /**
+     * <code>string tenGoi = 2;</code>
+     */
+    public java.lang.String getTenGoi() {
+      java.lang.Object ref = tenGoi_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tenGoi_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string tenGoi = 2;</code>
+     */
+    public com.google.protobuf.ByteString
+        getTenGoiBytes() {
+      java.lang.Object ref = tenGoi_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tenGoi_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -157,6 +895,9 @@ public final class CanBoOuterClass {
       if (!getMaDinhDanhBytes().isEmpty()) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, maDinhDanh_);
       }
+      if (!getTenGoiBytes().isEmpty()) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, tenGoi_);
+      }
       unknownFields.writeTo(output);
     }
 
@@ -168,6 +909,9 @@ public final class CanBoOuterClass {
       size = 0;
       if (!getMaDinhDanhBytes().isEmpty()) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, maDinhDanh_);
+      }
+      if (!getTenGoiBytes().isEmpty()) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, tenGoi_);
       }
       size += unknownFields.getSerializedSize();
       memoizedSize = size;
@@ -187,6 +931,8 @@ public final class CanBoOuterClass {
       boolean result = true;
       result = result && getMaDinhDanh()
           .equals(other.getMaDinhDanh());
+      result = result && getTenGoi()
+          .equals(other.getTenGoi());
       result = result && unknownFields.equals(other.unknownFields);
       return result;
     }
@@ -200,6 +946,8 @@ public final class CanBoOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MADINHDANH_FIELD_NUMBER;
       hash = (53 * hash) + getMaDinhDanh().hashCode();
+      hash = (37 * hash) + TENGOI_FIELD_NUMBER;
+      hash = (53 * hash) + getTenGoi().hashCode();
       hash = (29 * hash) + unknownFields.hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +1083,8 @@ public final class CanBoOuterClass {
         super.clear();
         maDinhDanh_ = "";
 
+        tenGoi_ = "";
+
         return this;
       }
 
@@ -362,6 +1112,7 @@ public final class CanBoOuterClass {
       public com.fds.flex.grpc.CanBoOuterClass.FindByMDDRequest buildPartial() {
         com.fds.flex.grpc.CanBoOuterClass.FindByMDDRequest result = new com.fds.flex.grpc.CanBoOuterClass.FindByMDDRequest(this);
         result.maDinhDanh_ = maDinhDanh_;
+        result.tenGoi_ = tenGoi_;
         onBuilt();
         return result;
       }
@@ -412,6 +1163,10 @@ public final class CanBoOuterClass {
         if (other == com.fds.flex.grpc.CanBoOuterClass.FindByMDDRequest.getDefaultInstance()) return this;
         if (!other.getMaDinhDanh().isEmpty()) {
           maDinhDanh_ = other.maDinhDanh_;
+          onChanged();
+        }
+        if (!other.getTenGoi().isEmpty()) {
+          tenGoi_ = other.tenGoi_;
           onChanged();
         }
         this.mergeUnknownFields(other.unknownFields);
@@ -508,6 +1263,75 @@ public final class CanBoOuterClass {
   checkByteStringIsUtf8(value);
         
         maDinhDanh_ = value;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tenGoi_ = "";
+      /**
+       * <code>string tenGoi = 2;</code>
+       */
+      public java.lang.String getTenGoi() {
+        java.lang.Object ref = tenGoi_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tenGoi_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string tenGoi = 2;</code>
+       */
+      public com.google.protobuf.ByteString
+          getTenGoiBytes() {
+        java.lang.Object ref = tenGoi_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tenGoi_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string tenGoi = 2;</code>
+       */
+      public Builder setTenGoi(
+          java.lang.String value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  
+        tenGoi_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string tenGoi = 2;</code>
+       */
+      public Builder clearTenGoi() {
+        
+        tenGoi_ = getDefaultInstance().getTenGoi();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string tenGoi = 2;</code>
+       */
+      public Builder setTenGoiBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) {
+    throw new NullPointerException();
+  }
+  checkByteStringIsUtf8(value);
+        
+        tenGoi_ = value;
         onChanged();
         return this;
       }
@@ -3238,6 +4062,11 @@ public final class CanBoOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_AddCanBoRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_AddCanBoRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_FindByMDDRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3271,19 +4100,21 @@ public final class CanBoOuterClass {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\013CanBo.proto\"&\n\020FindByMDDRequest\022\022\n\nMaD" +
-      "inhDanh\030\001 \001(\t\">\n\024FindByMDD_MPBRequest\022\022\n" +
-      "\nMaDinhDanh\030\001 \001(\t\022\022\n\nMaPhienBan\030\002 \001(\t\"E\n" +
-      "\021changeLogsRequest\022\027\n\017thoiGianCapNhat\030\001 " +
-      "\001(\t\022\027\n\017trangThaiDuLieu\030\002 \001(\t\"I\n\013APIRespo" +
-      "nse\022\013\n\003req\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status" +
-      "\030\003 \001(\005\022\017\n\007message\030\004 \001(\t\"\007\n\005Empty2\262\001\n\005Can" +
-      "Bo\0223\n\020findByMaDinhDanh\022\021.FindByMDDReques" +
-      "t\032\014.APIResponse\022.\n\nchangeLogs\022\022.changeLo" +
-      "gsRequest\032\014.APIResponse\022D\n\035findByMaDinhD" +
-      "anhAndMaPhienBan\022\025.FindByMDD_MPBRequest\032" +
-      "\014.APIResponseB\023\n\021com.fds.flex.grpcb\006prot" +
-      "o3"
+      "\n\013CanBo.proto\"6\n\017AddCanBoRequest\022\022\n\nmaDi" +
+      "nhDanh\030\001 \001(\t\022\017\n\007hoVaTen\030\002 \001(\t\"6\n\020FindByM" +
+      "DDRequest\022\022\n\nMaDinhDanh\030\001 \001(\t\022\016\n\006tenGoi\030" +
+      "\002 \001(\t\">\n\024FindByMDD_MPBRequest\022\022\n\nMaDinhD" +
+      "anh\030\001 \001(\t\022\022\n\nMaPhienBan\030\002 \001(\t\"E\n\021changeL" +
+      "ogsRequest\022\027\n\017thoiGianCapNhat\030\001 \001(\t\022\027\n\017t" +
+      "rangThaiDuLieu\030\002 \001(\t\"I\n\013APIResponse\022\013\n\003r" +
+      "eq\030\001 \001(\t\022\014\n\004resp\030\002 \001(\t\022\016\n\006status\030\003 \001(\005\022\017" +
+      "\n\007message\030\004 \001(\t\"\007\n\005Empty2\336\001\n\005CanBo\0223\n\020fi" +
+      "ndByMaDinhDanh\022\021.FindByMDDRequest\032\014.APIR" +
+      "esponse\022.\n\nchangeLogs\022\022.changeLogsReques" +
+      "t\032\014.APIResponse\022D\n\035findByMaDinhDanhAndMa" +
+      "PhienBan\022\025.FindByMDD_MPBRequest\032\014.APIRes" +
+      "ponse\022*\n\010addCanBo\022\020.AddCanBoRequest\032\014.AP" +
+      "IResponseB\023\n\021com.fds.flex.grpcb\006proto3"
     };
     com.google.protobuf.Descriptors.FileDescriptor.InternalDescriptorAssigner assigner =
         new com.google.protobuf.Descriptors.FileDescriptor.    InternalDescriptorAssigner() {
@@ -3297,32 +4128,38 @@ public final class CanBoOuterClass {
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         }, assigner);
-    internal_static_FindByMDDRequest_descriptor =
+    internal_static_AddCanBoRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_AddCanBoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_AddCanBoRequest_descriptor,
+        new java.lang.String[] { "MaDinhDanh", "HoVaTen", });
+    internal_static_FindByMDDRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_FindByMDDRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_FindByMDDRequest_descriptor,
-        new java.lang.String[] { "MaDinhDanh", });
+        new java.lang.String[] { "MaDinhDanh", "TenGoi", });
     internal_static_FindByMDD_MPBRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_FindByMDD_MPBRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_FindByMDD_MPBRequest_descriptor,
         new java.lang.String[] { "MaDinhDanh", "MaPhienBan", });
     internal_static_changeLogsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_changeLogsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_changeLogsRequest_descriptor,
         new java.lang.String[] { "ThoiGianCapNhat", "TrangThaiDuLieu", });
     internal_static_APIResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_APIResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_APIResponse_descriptor,
         new java.lang.String[] { "Req", "Resp", "Status", "Message", });
     internal_static_Empty_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_Empty_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_Empty_descriptor,
